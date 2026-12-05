@@ -1693,3 +1693,122 @@ ul { list-style: none; padding: 0; margin: 0; }
     border-bottom-color: var(--c-border-dark);
   }
 }
+
+/* ──────────────────────────────────────────
+   SERVICE DISCOVERY (Dec 5 2026): every path leads to a service page
+────────────────────────────────────────── */
+/* Home: six cards, one audience line */
+#servicios { scroll-margin-top: var(--nav-h); }
+.services-showcase__lead {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--c-text-muted);
+  max-width: 520px;
+  margin: 1.25rem 0 0;
+}
+.svc-editorial { row-gap: 3.5rem; }
+.svc-editorial .svc-e:nth-child(n+4) { transition-delay: 0.35s; }
+.svc-e__link { height: 100%; }
+.svc-e__tag { color: var(--c-accent); letter-spacing: 0.12em; }
+/* Services list: photo and title open the page too; the text link reads as a link */
+a.service-row__visual { display: block; }
+.service-row__title a { color: inherit; transition: color var(--t-fast); }
+.service-row:hover .service-row__title a,
+.service-row__title a:focus-visible { color: var(--c-accent); }
+.service-row__link { font-size: 0.8125rem; text-decoration-color: rgba(255, 255, 255, 0.4); }
+
+/* Theme: each moment points to the service behind it */
+.moment__link {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.5rem 0;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 0.4em;
+  text-decoration-thickness: 1px;
+  text-decoration-color: rgba(255, 255, 255, 0.4);
+  transition: text-decoration-color var(--t-fast), color var(--t-fast);
+}
+.moment__link:hover, .moment__link:focus-visible { color: var(--c-accent); text-decoration-color: currentColor; }
+
+/* Service pages: small row of links to the other five services */
+.svc-others {
+  background: var(--c-bg-dark);
+  border-top: 1px solid var(--c-border);
+  border-bottom: 1px solid var(--c-border);
+  padding: 2rem 0;
+}
+.svc-others .container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.75rem 2rem;
+}
+.svc-others__label {
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--c-text-muted);
+}
+.svc-others__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.75rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.svc-others__list a {
+  display: inline-block;
+  padding: 0.5rem 0;
+  font-size: 0.9375rem;
+  color: var(--c-text);
+  text-decoration: underline;
+  text-underline-offset: 0.4em;
+  text-decoration-thickness: 1px;
+  text-decoration-color: rgba(255, 255, 255, 0.22);
+  transition: color var(--t-fast), text-decoration-color var(--t-fast);
+}
+.svc-others__list a:hover,
+.svc-others__list a:focus-visible { color: var(--c-accent); text-decoration-color: currentColor; }
+@media (max-width: 768px) {
+  .svc-others { padding: 1.5rem 0; }
+  .svc-others .container { flex-direction: column; align-items: flex-start; gap: 0.75rem; }
+  .svc-others__list { gap: 0.5rem; }
+  .svc-others__list a {
+    padding: 0.5rem 0.875rem;
+    font-size: 0.875rem;
+    text-decoration: none;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 999px;
+  }
+  .svc-others__list a:hover,
+  .svc-others__list a:focus-visible { border-color: currentColor; }
+}
+
+/* Mobile menu: the six services are always listed (the collapse scrolls) */
+@media (max-width: 991px) {
+  .nav-sub__menu { display: block; }
+  .nav-sub__toggle { display: none; }
+}
+
+/* Contact: form visible at first glance (hero tighter, section starts right under it) */
+.page-hero:has(+ .contact-section) { padding-bottom: 2rem; }
+.contact-section { padding-top: 1.5rem; }
+
+/* Contact: demo notice shown on submit (nothing is sent) */
+.contact-form__demo {
+  margin: 1.25rem 0 0;
+  padding: 0.875rem 1rem;
+  border: 1px solid rgba(var(--c-accent-rgb), 0.4);
+  border-radius: var(--r-sm);
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--c-text);
+}
+.contact-form__demo[hidden] { display: none; }

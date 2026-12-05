@@ -725,3 +725,7 @@ html:not(.motion) .guard__on { -webkit-mask-image: none; mask-image: none; }
   .energy-card { width: 52%; }
   .voice-bubble span:not(.voice-bubble__mic) { font-size: 0.64rem; }
 }
+
+/* Eyebrow with a leading icon at text size */
+.eyebrow--icon { display: inline-flex; align-items: center; gap: 0.5em; }
+.eyebrow--icon svg { width: 1.15em; height: 1.15em; flex: none; color: var(--c-accent); }

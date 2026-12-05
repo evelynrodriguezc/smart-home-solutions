@@ -6,8 +6,8 @@
   <title data-i18n-title="title.theme">¿Qué es la Domótica? — SmartHome</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
-  <link rel="stylesheet" href="./css/styles.css?v=202612042245">
-  <link rel="stylesheet" href="./css/motion.css?v=202612042245">
+  <link rel="stylesheet" href="./css/styles.css?v=202612051200">
+  <link rel="stylesheet" href="./css/motion.css?v=202612051200">
   <script>
     (function () {
       var d = document.documentElement;
@@ -16,7 +16,7 @@
       try { var l = localStorage.getItem('smartHome.lang'); if (l === 'en' || l === 'es') d.lang = l; } catch (e) {}
     })();
   </script>
-  <script src="./js/i18n.js?v=202612042245" defer></script>
+  <script src="./js/i18n.js?v=202612051200" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="nav.skip">Saltar al contenido</a>
@@ -85,6 +85,7 @@
         <span class="moment__time reveal" data-i18n="theme.moment.1.time">07:00</span>
         <h2 class="moment__title reveal reveal-d1" data-i18n="theme.moment.1.title">La luz entra sola.</h2>
         <p class="moment__text reveal reveal-d2" data-i18n="theme.moment.1.text">Las persianas suben con el sol y la casa ya está a la temperatura que te gusta. Antes de que abras los ojos.</p>
+        <a href="./clima.html" class="moment__link reveal reveal-d3"><span data-i18n="theme.moment.1.link">Así funciona: Climatización</span></a>
       </div>
     </article>
     <article class="moment moment--reverse">
@@ -95,6 +96,7 @@
         <span class="moment__time reveal" data-i18n="theme.moment.2.time">Al salir</span>
         <h2 class="moment__title reveal reveal-d1" data-i18n="theme.moment.2.title">Un gesto y todo queda en orden.</h2>
         <p class="moment__text reveal reveal-d2" data-i18n="theme.moment.2.text">Luces apagadas, puertas cerradas, cámaras atentas. Sin repasar nada, sin volver a comprobar.</p>
+        <a href="./seguridad.html" class="moment__link reveal reveal-d3"><span data-i18n="theme.moment.2.link">Así funciona: Seguridad</span></a>
       </div>
     </article>
     <article class="moment">
@@ -105,6 +107,7 @@
         <span class="moment__time reveal" data-i18n="theme.moment.3.time">Por la noche</span>
         <h2 class="moment__title reveal reveal-d1" data-i18n="theme.moment.3.title">Una palabra. El salón baja la voz.</h2>
         <p class="moment__text reveal reveal-d2" data-i18n="theme.moment.3.text">Una escena para cenar, otra para la película. Luz cálida, temperatura justa, todo a su hora.</p>
+        <a href="./iluminacion.html" class="moment__link reveal reveal-d3"><span data-i18n="theme.moment.3.link">Así funciona: Iluminación</span></a>
       </div>
     </article>
   </section>
@@ -151,8 +154,10 @@
           <ul class="footer-col__links">
             <li><a href="./automatizacion.html" data-i18n="footer.svc.auto">Automatización</a></li>
             <li><a href="./seguridad.html" data-i18n="footer.svc.sec">Seguridad</a></li>
-            <li><a href="./clima.html" data-i18n="footer.svc.clima">Climatización</a></li>
+            <li><a href="./energia.html" data-i18n="footer.svc.energy">Ahorro energético</a></li>
             <li><a href="./iluminacion.html" data-i18n="footer.svc.light">Iluminación</a></li>
+            <li><a href="./voz.html" data-i18n="footer.svc.voice">Control por voz</a></li>
+            <li><a href="./clima.html" data-i18n="footer.svc.clima">Climatización</a></li>
           </ul>
         </div>
         <div>
@@ -186,6 +191,6 @@
     }, { threshold: 0, rootMargin: '0px 0px -12% 0px' });
     revealEls.forEach(el => io.observe(el));
   </script>
-  <script src="./js/motion.js?v=202612042245"></script>
+  <script src="./js/motion.js?v=202612051200"></script>
 </body>
 </html>

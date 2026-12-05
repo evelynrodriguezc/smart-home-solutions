@@ -19,8 +19,8 @@
 
       /* Hero (index) */
       'hero.eyebrow': 'Domótica Residencial de Lujo',
-      'hero.headline1': 'Tu hogar,',
-      'hero.headline2': 'Inteligente',
+      'hero.headline1': 'Llegas.',
+      'hero.headline2': 'La casa ya lo sabe',
       'hero.body': 'Diseñamos y automatizamos espacios residenciales con tecnología invisible que se adapta a tu vida — no al revés.',
       'hero.cta.primary': 'Ver Servicios',
       'hero.cta.secondary': 'Solicitar visita',
@@ -38,22 +38,26 @@
 
       /* Services showcase (index) */
       'showcase.eyebrow': 'Lo que hacemos',
-      'showcase.title': 'Servicios <em>destacados</em>',
+      'showcase.title': 'Lo que la casa <em>hace por ti</em>',
       'showcase.link': 'Ver todos los servicios',
-      'showcase.iluminacion.tag': 'Automatización',
-      'showcase.iluminacion.title': 'Iluminación Inteligente',
-      'showcase.iluminacion.desc': 'Control total del ambiente luminoso con escenas personalizadas por habitación.',
-      'showcase.seguridad.tag': 'Seguridad',
-      'showcase.seguridad.title': 'Seguridad Conectada',
-      'showcase.seguridad.desc': 'Cámaras HD, sensores y alertas en tiempo real desde cualquier lugar.',
-      'showcase.clima.tag': 'Confort',
-      'showcase.clima.title': 'Climatización Inteligente',
-      'showcase.clima.desc': 'Temperatura perfecta en cada habitación, de forma automática.',
+      'showcase.lead': 'Viviendas unifamiliares y reformas integrales. Trabajamos con tu arquitecto desde el plano.',
+      'services.01.hook': 'La casa, en piloto automático. Sabe cuándo despiertas, sales y vuelves.',
+      'services.02.hook': 'Tranquilidad, aunque no estés. Te avisa solo cuando importa.',
+      'services.03.hook': 'Gastar menos, sin pensar en ello. Tú solo ves la factura bajar.',
+      'services.04.hook': 'La luz, por capas. La luz justa en cada momento, sin más focos.',
+      'services.05.hook': 'Pídelo, sin buscar el móvil. Alexa, Google o Siri en toda la casa.',
+      'services.06.hook': 'La temperatura justa, antes de llegar. Cada habitación por separado.',
+      'footer.svc.energy': 'Ahorro energético',
+      'footer.svc.voice': 'Control por voz',
+      'theme.moment.1.link': 'Así funciona: Climatización',
+      'theme.moment.2.link': 'Así funciona: Seguridad',
+      'theme.moment.3.link': 'Así funciona: Iluminación',
+      'svc.others': 'Otros servicios',
 
       /* Stats */
       'stats.homes': 'Hogares automatizados',
       'stats.years': 'Años de experiencia',
-      'stats.satisfaction': 'Clientes satisfechos',
+      'stats.satisfaction': 'Ahorro energético posible el primer año',
 
       /* CTA index */
       'cta.home.title': '¿Quieres transformar<br><em>tu hogar?</em>',
@@ -106,21 +110,21 @@
 
       /* Services list header */
       'services.list.eyebrow': 'Catálogo completo',
-      'services.list.title': 'Cada servicio, <em>a tu medida</em>',
+      'services.list.title': 'Seis maneras de que la casa <em>trabaje por ti</em>',
 
       /* Services 6 rows */
       'services.01.title': 'Automatización del Hogar',
-      'services.01.body': 'Conecta y controla luces, persianas, puertas de garaje y electrodomésticos desde una única aplicación. Crea rutinas que se activan automáticamente: amanecer, noche, salida de casa.',
+      'services.01.body': 'Rutinas que corren solas: persianas, luces y garaje saben a qué hora despiertas, cuándo sales y cuándo vuelves. Tú no tienes que tocar nada.',
       'services.02.title': 'Seguridad Inteligente',
-      'services.02.body': 'Cámaras de alta resolución, sensores de movimiento y sistemas de alarma conectados. Recibe alertas instantáneas en tu móvil y accede al vídeo en vivo desde cualquier lugar del mundo.',
+      'services.02.body': 'Cámaras, sensores y luces que trabajan juntos. La casa nota lo que pasa, reacciona sola y te avisa solo cuando importa.',
       'services.03.title': 'Ahorro Energético',
-      'services.03.body': 'Monitoriza el consumo en tiempo real y automatiza dispositivos para que solo funcionen cuando se necesitan. Nuestros sistemas reducen el consumo eléctrico hasta un 30% en el primer año.',
+      'services.03.body': 'La casa mide lo que consume, apaga lo que nadie usa y aprovecha la energía cuando es más barata. Hasta un 30% menos el primer año.',
       'services.04.title': 'Iluminación Inteligente',
-      'services.04.body': 'Controla la intensidad y temperatura de color de cada punto de luz desde tu móvil. Crea escenas personalizadas para cada momento: cena, película, trabajo, descanso.',
+      'services.04.body': 'No se trata de poner más focos. Tres capas de luz que aparecen cuando hacen falta: una escena para cenar, otra para la película.',
       'services.05.title': 'Control por Voz',
-      'services.05.body': 'Integración nativa con Alexa, Google Home y Siri. Controla toda tu instalación con comandos naturales. Sin pantallas, sin fricciones — solo di lo que necesitas.',
+      'services.05.body': 'Alexa, Google Home o Siri conectados a toda la casa. Le hablas como a una persona y responde con lo que de verdad está pasando.',
       'services.06.title': 'Climatización Inteligente',
-      'services.06.body': 'Termostatos inteligentes que aprenden tus hábitos y ajustan la temperatura de forma automática por habitación. El ambiente perfecto siempre que llegues a casa.',
+      'services.06.body': 'Termostatos que aprenden tus horarios y ajustan cada habitación por separado. Llegas y la casa ya está como te gusta.',
       'services.row.link': 'Solicitar información',
 
       /* CTA services */
@@ -147,6 +151,7 @@
       'contact.form.message.label': 'Tu mensaje',
       'contact.form.message.placeholder': 'Cuéntanos qué quieres automatizar, el tamaño de tu hogar, o cualquier detalle que consideres relevante…',
       'contact.form.submit': 'Enviar mensaje',
+      'contact.form.demo': 'Sitio de muestra: el mensaje no se envió.',
 
       /* Contact info */
       'contact.info.title': 'También puedes<br>encontrarnos aquí',
@@ -161,7 +166,7 @@
       /* Energy / Voice / Climate pages */
       'energy.layers.alt': 'Sala luminosa de día',
       'title.energy': 'Ahorro Energético — SmartHome',
-      'energy.hero.eyebrow': 'Servicio 03 · Ahorro energético',
+      'energy.hero.eyebrow': 'Ahorro energético',
       'energy.hero.title': 'Gastar menos,<br><em>sin pensar en ello</em>',
       'energy.hero.body': 'La casa mide lo que consume, apaga lo que nadie usa y aprovecha la energía cuando es más barata. Tú solo ves la factura bajar.',
       'energy.layers.eyebrow': 'Un mes cualquiera',
@@ -199,7 +204,7 @@
       'energy.faq.3.a': 'Solo tú. Se guardan en la central de tu casa y tú decides si compartes algo.',
       'voice.layers.alt': 'Puerta de entrada con porche',
       'title.voice': 'Control por Voz — SmartHome',
-      'voice.hero.eyebrow': 'Servicio 05 · Control por voz',
+      'voice.hero.eyebrow': 'Control por voz',
       'voice.hero.title': 'Pídelo,<br><em>sin buscar el móvil</em>',
       'voice.hero.body': 'Alexa, Google Home o Siri conectados a toda la casa. Le preguntas como a una persona y te responde con lo que de verdad está pasando.',
       'voice.layers.eyebrow': 'Antes de salir',
@@ -240,7 +245,7 @@
       'voice.faq.3.a': 'Sí. Y en una misma casa cada persona puede hablarle en su idioma.',
       'clima.layers.alt': 'Dormitorio con paredes azules',
       'title.clima': 'Climatización Inteligente — SmartHome',
-      'clima.hero.eyebrow': 'Servicio 06 · Climatización',
+      'clima.hero.eyebrow': 'Climatización',
       'clima.hero.title': 'La temperatura justa,<br><em>antes de llegar</em>',
       'clima.hero.body': 'Termostatos que aprenden tus horarios y ajustan cada habitación por separado. Llegas y la casa ya está como te gusta.',
       'clima.layers.eyebrow': 'Una tarde cualquiera',
@@ -281,7 +286,7 @@
 
       /* Security page */
       'title.security': 'Seguridad Inteligente — SmartHome',
-      'sec.hero.eyebrow': 'Servicio 02 · Seguridad',
+      'sec.hero.eyebrow': 'Seguridad',
       'sec.hero.title': 'Tranquilidad,<br><em>aunque no estés</em>',
       'sec.hero.body': 'Cámaras, sensores y luces que trabajan juntos. La casa nota lo que pasa, reacciona sola y te avisa solo cuando importa.',
       'sec.layers.eyebrow': 'Una noche cualquiera',
@@ -324,7 +329,7 @@
 
       /* Automation page */
       'title.automation': 'Automatización del Hogar — SmartHome',
-      'auto.hero.eyebrow': 'Servicio 01 · Automatización',
+      'auto.hero.eyebrow': 'Automatización',
       'auto.hero.title': 'La casa,<br><em>en piloto automático</em>',
       'auto.hero.body': 'Rutinas que corren solas: la casa sabe a qué hora despiertas, cuándo sales y cuándo vuelves. Tú no tienes que tocar nada.',
       'auto.layers.eyebrow': 'Un día cualquiera',
@@ -359,8 +364,8 @@
       /* Lighting page */
       'title.lighting': 'Iluminación Inteligente — SmartHome',
       'svc.back': 'Todos los servicios',
-      'services.row.more': 'Ver servicio',
-      'lighting.hero.eyebrow': 'Servicio 04 · Iluminación',
+      'services.row.more': 'Ver cómo funciona',
+      'lighting.hero.eyebrow': 'Iluminación',
       'lighting.hero.title': 'La luz,<br><em>por capas</em>',
       'lighting.hero.body': 'Una buena iluminación no es poner más focos. Es combinar tres tipos de luz y dejar que cada una aparezca cuando hace falta.',
       'lighting.layers.eyebrow': 'Cómo se diseña',
@@ -416,8 +421,8 @@
 
       /* Hero */
       'hero.eyebrow': 'Luxury Residential Home Automation',
-      'hero.headline1': 'Your home,',
-      'hero.headline2': 'Intelligent',
+      'hero.headline1': 'Come home.',
+      'hero.headline2': 'The house already knows',
       'hero.body': 'We design and automate residential spaces with invisible technology that adapts to your life — not the other way around.',
       'hero.cta.primary': 'View Services',
       'hero.cta.secondary': 'Request a visit',
@@ -435,22 +440,26 @@
 
       /* Showcase */
       'showcase.eyebrow': 'What we do',
-      'showcase.title': 'Featured <em>services</em>',
+      'showcase.title': 'What the house <em>does for you</em>',
       'showcase.link': 'View all services',
-      'showcase.iluminacion.tag': 'Automation',
-      'showcase.iluminacion.title': 'Smart Lighting',
-      'showcase.iluminacion.desc': 'Full control of lighting ambience with custom scenes for each room.',
-      'showcase.seguridad.tag': 'Security',
-      'showcase.seguridad.title': 'Connected Security',
-      'showcase.seguridad.desc': 'HD cameras, sensors and real-time alerts from anywhere.',
-      'showcase.clima.tag': 'Comfort',
-      'showcase.clima.title': 'Smart Climate Control',
-      'showcase.clima.desc': 'Perfect temperature in every room, automatically.',
+      'showcase.lead': 'Single-family homes and full renovations. We work with your architect from the first drawing.',
+      'services.01.hook': 'Your home, on autopilot. It knows when you wake up, leave and come back.',
+      'services.02.hook': 'Peace of mind, even when you’re away. It only alerts you when it matters.',
+      'services.03.hook': 'Spend less, without thinking about it. You just watch the bill go down.',
+      'services.04.hook': 'Light, in layers. The right light for every moment, not more fixtures.',
+      'services.05.hook': 'Just say it, no phone needed. Alexa, Google or Siri across the house.',
+      'services.06.hook': 'The right temperature, before you arrive. Every room on its own.',
+      'footer.svc.energy': 'Energy savings',
+      'footer.svc.voice': 'Voice control',
+      'theme.moment.1.link': 'How it works: Climate',
+      'theme.moment.2.link': 'How it works: Security',
+      'theme.moment.3.link': 'How it works: Lighting',
+      'svc.others': 'Other services',
 
       /* Stats */
       'stats.homes': 'Homes automated',
       'stats.years': 'Years of experience',
-      'stats.satisfaction': 'Client satisfaction',
+      'stats.satisfaction': 'Potential energy savings, first year',
 
       /* CTA index */
       'cta.home.title': 'Ready to transform<br><em>your home?</em>',
@@ -503,21 +512,21 @@
 
       /* Services list */
       'services.list.eyebrow': 'Full catalog',
-      'services.list.title': 'Every service, <em>tailored to you</em>',
+      'services.list.title': 'Six ways to make the house <em>work for you</em>',
 
       /* 6 services */
       'services.01.title': 'Home Automation',
-      'services.01.body': 'Connect and control lights, shades, garage doors and appliances from a single app. Create routines that trigger automatically: sunrise, night, leaving home.',
+      'services.01.body': 'Routines that run on their own: shades, lights and garage know when you wake up, when you leave and when you come back. You don’t have to touch a thing.',
       'services.02.title': 'Smart Security',
-      'services.02.body': 'High-resolution cameras, motion sensors and connected alarm systems. Get instant alerts on your phone and access live video from anywhere in the world.',
+      'services.02.body': 'Cameras, sensors and lights working together. The house notices what happens, reacts on its own and only alerts you when it matters.',
       'services.03.title': 'Energy Savings',
-      'services.03.body': 'Monitor consumption in real time and automate devices to run only when needed. Our systems reduce electricity consumption by up to 30% in the first year.',
+      'services.03.body': 'The house measures what it uses, switches off what nobody needs and uses energy when it is cheapest. Up to 30% less in the first year.',
       'services.04.title': 'Smart Lighting',
-      'services.04.body': 'Control the intensity and color temperature of every light point from your phone. Create custom scenes for every moment: dinner, movie, work, rest.',
+      'services.04.body': 'It isn’t about adding more fixtures. Three layers of light that appear when needed: one scene for dinner, another for the movie.',
       'services.05.title': 'Voice Control',
-      'services.05.body': 'Native integration with Alexa, Google Home and Siri. Control your entire installation with natural commands. No screens, no friction — just say what you need.',
+      'services.05.body': 'Alexa, Google Home or Siri connected to the whole house. You talk to it like a person and it answers with what is really going on.',
       'services.06.title': 'Smart Climate Control',
-      'services.06.body': 'Smart thermostats that learn your habits and adjust temperature automatically per room. The perfect environment every time you come home.',
+      'services.06.body': 'Thermostats that learn your schedule and adjust every room separately. You arrive and the house is already just how you like it.',
       'services.row.link': 'Request info',
 
       /* CTA services */
@@ -544,6 +553,7 @@
       'contact.form.message.label': 'Your message',
       'contact.form.message.placeholder': 'Tell us what you want to automate, the size of your home, or any detail you consider relevant…',
       'contact.form.submit': 'Send message',
+      'contact.form.demo': 'Demo site: your message was not sent.',
 
       /* Contact info */
       'contact.info.title': 'You can also<br>find us here',
@@ -558,7 +568,7 @@
       /* Energy / Voice / Climate pages */
       'energy.layers.alt': 'Bright living room during the day',
       'title.energy': 'Energy Savings — SmartHome',
-      'energy.hero.eyebrow': 'Service 03 · Energy savings',
+      'energy.hero.eyebrow': 'Energy savings',
       'energy.hero.title': 'Spend less,<br><em>without thinking about it</em>',
       'energy.hero.body': 'The house measures what it uses, switches off what nobody needs and uses energy when it is cheapest. You just watch the bill go down.',
       'energy.layers.eyebrow': 'Any given month',
@@ -596,7 +606,7 @@
       'energy.faq.3.a': 'Only you. They are stored on your home hub and you decide whether to share anything.',
       'voice.layers.alt': 'Front door with a porch',
       'title.voice': 'Voice Control — SmartHome',
-      'voice.hero.eyebrow': 'Service 05 · Voice control',
+      'voice.hero.eyebrow': 'Voice control',
       'voice.hero.title': 'Just say it,<br><em>no phone needed</em>',
       'voice.hero.body': 'Alexa, Google Home or Siri connected to the whole house. Ask it like you would a person and it answers with what is really going on.',
       'voice.layers.eyebrow': 'Before you leave',
@@ -637,7 +647,7 @@
       'voice.faq.3.a': 'Yes. And in the same home everyone can speak to it in their own language.',
       'clima.layers.alt': 'Bedroom with blue walls',
       'title.clima': 'Smart Climate Control — SmartHome',
-      'clima.hero.eyebrow': 'Service 06 · Climate control',
+      'clima.hero.eyebrow': 'Climate control',
       'clima.hero.title': 'The right temperature,<br><em>before you arrive</em>',
       'clima.hero.body': 'Thermostats that learn your schedule and adjust each room separately. You walk in and the house is already just right.',
       'clima.layers.eyebrow': 'Any given evening',
@@ -678,7 +688,7 @@
 
       /* Security page */
       'title.security': 'Smart Security — SmartHome',
-      'sec.hero.eyebrow': 'Service 02 · Security',
+      'sec.hero.eyebrow': 'Security',
       'sec.hero.title': 'Peace of mind,<br><em>even when you\'re away</em>',
       'sec.hero.body': 'Cameras, sensors and lights that work together. The house notices what happens, reacts on its own and only alerts you when it matters.',
       'sec.layers.eyebrow': 'Any given night',
@@ -721,7 +731,7 @@
 
       /* Automation page */
       'title.automation': 'Home Automation — SmartHome',
-      'auto.hero.eyebrow': 'Service 01 · Automation',
+      'auto.hero.eyebrow': 'Automation',
       'auto.hero.title': 'Your home,<br><em>on autopilot</em>',
       'auto.hero.body': 'Routines that run on their own: the house knows when you wake up, when you leave and when you get back. You don\'t have to touch a thing.',
       'auto.layers.eyebrow': 'Any given day',
@@ -756,8 +766,8 @@
       /* Lighting page */
       'title.lighting': 'Smart Lighting — SmartHome',
       'svc.back': 'All services',
-      'services.row.more': 'View service',
-      'lighting.hero.eyebrow': 'Service 04 · Lighting',
+      'services.row.more': 'See how it works',
+      'lighting.hero.eyebrow': 'Lighting',
       'lighting.hero.title': 'Light,<br><em>in layers</em>',
       'lighting.hero.body': 'Good lighting isn\'t about adding more fixtures. It\'s about combining three kinds of light and letting each one appear when it\'s needed.',
       'lighting.layers.eyebrow': 'How it\'s designed',

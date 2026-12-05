@@ -6,8 +6,8 @@
   <title data-i18n-title="title.contact">Contacto — SmartHome</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
-  <link rel="stylesheet" href="./css/styles.css?v=202612042245">
-  <link rel="stylesheet" href="./css/motion.css?v=202612042245">
+  <link rel="stylesheet" href="./css/styles.css?v=202612051200">
+  <link rel="stylesheet" href="./css/motion.css?v=202612051200">
   <script>
     (function () {
       var d = document.documentElement;
@@ -16,7 +16,7 @@
       try { var l = localStorage.getItem('smartHome.lang'); if (l === 'en' || l === 'es') d.lang = l; } catch (e) {}
     })();
   </script>
-  <script src="./js/i18n.js?v=202612042245" defer></script>
+  <script src="./js/i18n.js?v=202612051200" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="nav.skip">Saltar al contenido</a>
@@ -87,7 +87,7 @@
             <p class="contact-form__sub" data-i18n="contact.form.sub">
               Completa el formulario y un experto te contactará para agendar una visita sin compromiso.
             </p>
-            <form>
+            <form id="contactForm">
               <div class="form-field">
                 <label for="nombre" data-i18n="contact.form.name.label">Nombre completo</label>
                 <input type="text" id="nombre" placeholder="¿Cómo te llamamos?" required autocomplete="name" data-i18n-attr="placeholder:contact.form.name.placeholder">
@@ -108,6 +108,7 @@
                 Enviar mensaje
               </button>
             </form>
+            <p class="contact-form__demo" id="formDemo" role="status" aria-live="polite" hidden data-i18n="contact.form.demo">Sitio de muestra: el mensaje no se envió.</p>
           </div>
         </div>
 
@@ -167,6 +168,26 @@
     </div>
   </section>
 
+  <!-- ── Stats Band ── -->
+  <section class="stats-band">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal">
+          <span class="stat-num" aria-label="200+"><span data-count="200" aria-hidden="true">200</span><span style="font-size:0.6em; color: var(--c-accent-light);">+</span></span>
+          <span class="stat-label" data-i18n="stats.homes">Hogares automatizados</span>
+        </div>
+        <div class="stat-item reveal reveal-d1">
+          <span class="stat-num" aria-label="6"><span data-count="6" aria-hidden="true">6</span></span>
+          <span class="stat-label" data-i18n="stats.years">Años de experiencia</span>
+        </div>
+        <div class="stat-item reveal reveal-d2">
+          <span class="stat-num" aria-label="30%"><span data-count="30" aria-hidden="true">30</span><span style="font-size:0.6em; color: var(--c-accent-light);">%</span></span>
+          <span class="stat-label" data-i18n="stats.satisfaction">Clientes satisfechos</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
   </main>
 
   <!-- ── Footer ── -->
@@ -191,8 +212,10 @@
           <ul class="footer-col__links">
             <li><a href="./automatizacion.html" data-i18n="footer.svc.auto">Automatización</a></li>
             <li><a href="./seguridad.html" data-i18n="footer.svc.sec">Seguridad</a></li>
-            <li><a href="./clima.html" data-i18n="footer.svc.clima">Climatización</a></li>
+            <li><a href="./energia.html" data-i18n="footer.svc.energy">Ahorro energético</a></li>
             <li><a href="./iluminacion.html" data-i18n="footer.svc.light">Iluminación</a></li>
+            <li><a href="./voz.html" data-i18n="footer.svc.voice">Control por voz</a></li>
+            <li><a href="./clima.html" data-i18n="footer.svc.clima">Climatización</a></li>
           </ul>
         </div>
         <div>
@@ -217,6 +240,15 @@
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
 
+    // Demo site: the form never sends anything; say so instead of pretending
+    const form = document.getElementById('contactForm');
+    const demoMsg = document.getElementById('formDemo');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      form.reset();
+      demoMsg.hidden = false;
+    });
+
     const revealEls = document.querySelectorAll('.reveal');
     const io = new IntersectionObserver((entries) => {
       entries.forEach(e => {
@@ -225,6 +257,6 @@
     }, { threshold: 0, rootMargin: '0px 0px -12% 0px' });
     revealEls.forEach(el => io.observe(el));
   </script>
-  <script src="./js/motion.js?v=202612042245"></script>
+  <script src="./js/motion.js?v=202612051200"></script>
 </body>
 </html>

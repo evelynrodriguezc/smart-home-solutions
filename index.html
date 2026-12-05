@@ -6,8 +6,8 @@
   <title data-i18n-title="title.home">SmartHome — Domótica Residencial de Lujo</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
-  <link rel="stylesheet" href="./css/styles.css?v=202612042245">
-  <link rel="stylesheet" href="./css/motion.css?v=202612042245">
+  <link rel="stylesheet" href="./css/styles.css?v=202612051200">
+  <link rel="stylesheet" href="./css/motion.css?v=202612051200">
   <script>
     (function () {
       var d = document.documentElement;
@@ -16,7 +16,7 @@
       try { var l = localStorage.getItem('smartHome.lang'); if (l === 'en' || l === 'es') d.lang = l; } catch (e) {}
     })();
   </script>
-  <script src="./js/i18n.js?v=202612042245" defer></script>
+  <script src="./js/i18n.js?v=202612051200" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="nav.skip">Saltar al contenido</a>
@@ -77,46 +77,27 @@
     <div class="hero__content">
       <span class="eyebrow" data-hero style="--i:0; display:inline-block" data-i18n="hero.eyebrow">Domótica Residencial de Lujo</span>
       <h1 class="hero__headline">
-        <span class="hero__headline-serif" data-hero style="--i:1" data-i18n="hero.headline1">Tu hogar,</span>
-        <span class="hero__headline-accent" data-hero style="--i:2" data-i18n="hero.headline2">Inteligente</span>
+        <span class="hero__headline-serif" data-hero style="--i:1" data-i18n="hero.headline1">Llegas.</span>
+        <span class="hero__headline-accent" data-hero style="--i:2" data-i18n="hero.headline2">La casa ya lo sabe</span>
       </h1>
       <p class="hero__body" data-hero style="--i:3" data-i18n="hero.body">
         Diseñamos y automatizamos espacios residenciales con tecnología invisible que se adapta a tu vida — no al revés.
       </p>
       <div class="hero__actions" data-hero style="--i:4">
         <a href="./contact.html" class="btn-gold" data-i18n="hero.cta.secondary">Solicitar visita</a>
-        <a href="./services.html" class="btn-ghost"><span data-i18n="hero.cta.primary">Ver Servicios</span></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── Stats Band ── -->
-  <section class="stats-band">
-    <div class="container">
-      <div class="stats-grid">
-        <div class="stat-item reveal">
-          <span class="stat-num" aria-label="200+"><span data-count="200" aria-hidden="true">200</span><span style="font-size:0.6em; color: var(--c-accent-light);">+</span></span>
-          <span class="stat-label" data-i18n="stats.homes">Hogares automatizados</span>
-        </div>
-        <div class="stat-item reveal reveal-d1">
-          <span class="stat-num" aria-label="6"><span data-count="6" aria-hidden="true">6</span></span>
-          <span class="stat-label" data-i18n="stats.years">Años de experiencia</span>
-        </div>
-        <div class="stat-item reveal reveal-d2">
-          <span class="stat-num" aria-label="98%"><span data-count="98" aria-hidden="true">98</span><span style="font-size:0.6em; color: var(--c-accent-light);">%</span></span>
-          <span class="stat-label" data-i18n="stats.satisfaction">Clientes satisfechos</span>
-        </div>
+        <a href="#servicios" class="btn-ghost"><span data-i18n="hero.cta.primary">Ver Servicios</span></a>
       </div>
     </div>
   </section>
 
   <!-- ── Services Showcase ── -->
-  <section class="services-showcase">
+  <section class="services-showcase" id="servicios">
     <div class="container">
       <div class="services-showcase__header">
         <div>
           <span class="eyebrow reveal" style="color: var(--c-text-muted);" data-i18n="showcase.eyebrow">Lo que hacemos</span>
-          <h2 class="section-title reveal-mask" data-i18n-html="showcase.title">Servicios <em>destacados</em></h2>
+          <h2 class="section-title reveal-mask" data-i18n-html="showcase.title">Lo que la casa <em>hace por ti</em></h2>
+          <p class="services-showcase__lead reveal reveal-d1" data-i18n="showcase.lead">Viviendas unifamiliares y reformas integrales. Trabajamos con tu arquitecto desde el plano.</p>
         </div>
         <a href="./services.html" class="section-link reveal reveal-d1">
           <span data-i18n="showcase.link">Ver todos los servicios</span>
@@ -125,34 +106,56 @@
 
       <div class="svc-editorial">
         <article class="svc-e reveal">
-          <a href="./iluminacion.html" class="svc-e__link" aria-labelledby="card-ilu">
+          <a href="./automatizacion.html" class="svc-e__link" aria-labelledby="card-automatizacion">
             <div class="svc-e__body">
-              <svg class="svc-e__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18v3m-3 0h6M8.5 15.5a6 6 0 1 1 7 0c-.6.5-1 1.2-1 2v.5h-5V17.5c0-.8-.4-1.5-1-2Z"/></svg>
-              <span class="svc-e__tag" data-i18n="showcase.iluminacion.tag">Automatización</span>
-              <h3 class="svc-e__title" id="card-ilu" data-i18n="showcase.iluminacion.title">Iluminación Inteligente</h3>
-              <p class="svc-e__desc" data-i18n="showcase.iluminacion.desc">Control total del ambiente luminoso con escenas personalizadas por habitación.</p>
+              <svg class="svc-e__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 11.5 12 5l8 6.5M6 10v9h12v-9M10 19v-5h4v5"/></svg>
+              <h3 class="svc-e__title" id="card-automatizacion" data-i18n="services.01.title">Automatización del Hogar</h3>
+              <p class="svc-e__desc" data-i18n="services.01.hook">La casa, en piloto automático. Sabe cuándo despiertas, sales y vuelves.</p>
             </div>
           </a>
         </article>
-
         <article class="svc-e reveal reveal-d1">
-          <a href="./seguridad.html" class="svc-e__link" aria-labelledby="card-seg">
+          <a href="./seguridad.html" class="svc-e__link" aria-labelledby="card-seguridad">
             <div class="svc-e__body">
               <svg class="svc-e__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3 4.5 6v5.5c0 4.6 3.2 8.3 7.5 9.5 4.3-1.2 7.5-4.9 7.5-9.5V6L12 3Zm-3 9 2 2 4-4.5"/></svg>
-              <span class="svc-e__tag" data-i18n="showcase.seguridad.tag">Seguridad</span>
-              <h3 class="svc-e__title" id="card-seg" data-i18n="showcase.seguridad.title">Seguridad Conectada</h3>
-              <p class="svc-e__desc" data-i18n="showcase.seguridad.desc">Cámaras HD, sensores y alertas en tiempo real desde cualquier lugar.</p>
+              <h3 class="svc-e__title" id="card-seguridad" data-i18n="services.02.title">Seguridad Inteligente</h3>
+              <p class="svc-e__desc" data-i18n="services.02.hook">Tranquilidad, aunque no estés. Te avisa solo cuando importa.</p>
             </div>
           </a>
         </article>
-
+        <article class="svc-e reveal reveal-d2">
+          <a href="./energia.html" class="svc-e__link" aria-labelledby="card-energia">
+            <div class="svc-e__body">
+              <svg class="svc-e__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13 3 5.5 13.5H12L11 21l7.5-10.5H12L13 3Z"/></svg>
+              <h3 class="svc-e__title" id="card-energia" data-i18n="services.03.title">Ahorro Energético</h3>
+              <p class="svc-e__desc" data-i18n="services.03.hook">Gastar menos, sin pensar en ello. Tú solo ves la factura bajar.</p>
+            </div>
+          </a>
+        </article>
+        <article class="svc-e reveal">
+          <a href="./iluminacion.html" class="svc-e__link" aria-labelledby="card-iluminacion">
+            <div class="svc-e__body">
+              <svg class="svc-e__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18v3m-3 0h6M8.5 15.5a6 6 0 1 1 7 0c-.6.5-1 1.2-1 2v.5h-5V17.5c0-.8-.4-1.5-1-2Z"/></svg>
+              <h3 class="svc-e__title" id="card-iluminacion" data-i18n="services.04.title">Iluminación Inteligente</h3>
+              <p class="svc-e__desc" data-i18n="services.04.hook">La luz, por capas. La luz justa en cada momento, sin más focos.</p>
+            </div>
+          </a>
+        </article>
+        <article class="svc-e reveal reveal-d1">
+          <a href="./voz.html" class="svc-e__link" aria-labelledby="card-voz">
+            <div class="svc-e__body">
+              <svg class="svc-e__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3.5a2.5 2.5 0 0 0-2.5 2.5v5a2.5 2.5 0 0 0 5 0V6A2.5 2.5 0 0 0 12 3.5ZM6.5 11a5.5 5.5 0 0 0 11 0M12 16.5V20.5"/></svg>
+              <h3 class="svc-e__title" id="card-voz" data-i18n="services.05.title">Control por Voz</h3>
+              <p class="svc-e__desc" data-i18n="services.05.hook">Pídelo, sin buscar el móvil. Alexa, Google o Siri en toda la casa.</p>
+            </div>
+          </a>
+        </article>
         <article class="svc-e reveal reveal-d2">
           <a href="./clima.html" class="svc-e__link" aria-labelledby="card-clima">
             <div class="svc-e__body">
               <svg class="svc-e__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5a2 2 0 0 0-2 2v7.3a3.5 3.5 0 1 0 4 0V6.5a2 2 0 0 0-2-2Zm0 6v6"/></svg>
-              <span class="svc-e__tag" data-i18n="showcase.clima.tag">Confort</span>
-              <h3 class="svc-e__title" id="card-clima" data-i18n="showcase.clima.title">Climatización Inteligente</h3>
-              <p class="svc-e__desc" data-i18n="showcase.clima.desc">Temperatura perfecta en cada habitación, de forma automática.</p>
+              <h3 class="svc-e__title" id="card-clima" data-i18n="services.06.title">Climatización Inteligente</h3>
+              <p class="svc-e__desc" data-i18n="services.06.hook">La temperatura justa, antes de llegar. Cada habitación por separado.</p>
             </div>
           </a>
         </article>
@@ -203,8 +206,10 @@
           <ul class="footer-col__links">
             <li><a href="./automatizacion.html" data-i18n="footer.svc.auto">Automatización</a></li>
             <li><a href="./seguridad.html" data-i18n="footer.svc.sec">Seguridad</a></li>
-            <li><a href="./clima.html" data-i18n="footer.svc.clima">Climatización</a></li>
+            <li><a href="./energia.html" data-i18n="footer.svc.energy">Ahorro energético</a></li>
             <li><a href="./iluminacion.html" data-i18n="footer.svc.light">Iluminación</a></li>
+            <li><a href="./voz.html" data-i18n="footer.svc.voice">Control por voz</a></li>
+            <li><a href="./clima.html" data-i18n="footer.svc.clima">Climatización</a></li>
           </ul>
         </div>
         <div>
@@ -243,6 +248,6 @@
     }, { threshold: 0, rootMargin: '0px 0px -12% 0px' });
     revealEls.forEach(el => io.observe(el));
   </script>
-  <script src="./js/motion.js?v=202612042245"></script>
+  <script src="./js/motion.js?v=202612051200"></script>
 </body>
 </html>

@@ -4,22 +4,46 @@
 
 # Home Automation Website
 
-This repository contains the source code for my **home automation services** website, designed with a minimalist and modern approach. The site includes four main pages:
+A sample website for a luxury residential home automation studio. Dark-first, minimal design, bilingual (Spanish by default, English via the ES / EN switch).
 
-- **Home**: Introduction to the brand.
-- **What is**: Detailed explanation of home automation and its benefits.
-- **Services**: Overview of the services offered, including home automation, smart security, climate control, and more.
-- **Contact**: Contact form for inquiries and quotes.
+> This is a demo site. The contact form does not send anything: on submit it shows a notice instead.
 
-## Technologies Used
+Live: [smart-home-solutions.evelynr.dev](https://smart-home-solutions.evelynr.dev)
 
-This project was developed using the following technologies:
+## Pages
 
-- **HTML5** for the website structure.
-- **CSS3** for custom styling.
-- **Bootstrap 5.0** for a responsive and adaptive design.
-- **Bootstrap Icons** for modern and lightweight icons.
+- **Home** (`index.html`): hero with an interactive light dimmer, the six services, and a call to action.
+- **What is** (`theme.html`): home automation told through three moments of the day, each linking to its service.
+- **Services** (`services.html`): the six services, each row linking to its own page.
+- **Service pages**: `automatizacion.html`, `seguridad.html`, `energia.html`, `iluminacion.html`, `voz.html`, `clima.html`. Each has a photo hero, a scroll story, links to the other services, what's included, and an FAQ.
+- **Contact** (`contact.html`): demo form (visible at first glance), contact details, and key figures.
 
+## Structure
 
-You can visit the live version of the website here: [Smart Home Solutions](https://evelynrodriguezc.github.io/smart-home-solutions/)
+```
+css/styles.css    design tokens and site-wide styles
+css/service.css   service page styles
+css/motion.css    intro and scroll animations
+js/i18n.js        ES / EN strings (every visible string has a data-i18n key)
+js/motion.js      reveals, dimmer, count-up, services submenu
+js/service.js     scroll story on service pages
+img/              WebP images
+```
 
+CSS and JS links carry a `?v=` version query for cache busting; bump it when those files change.
+
+## Technologies
+
+- HTML5 and CSS3, no build step
+- Bootstrap 5.0 and Bootstrap Icons
+- Vanilla JavaScript
+
+## Run locally
+
+Open `index.html` in a browser, or serve the folder:
+
+```
+python3 -m http.server
+```
+
+Deployed with GitHub Pages from `main`.
