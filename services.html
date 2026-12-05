@@ -7,17 +7,25 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
   <link rel="stylesheet" href="./css/styles.css">
   <link rel="stylesheet" href="./css/motion.css">
-  <script>document.documentElement.classList.add('motion')</script>
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('motion');
+      setTimeout(function () { d.classList.add('is-loaded'); }, 2500); // intro never stays hidden, even if motion.js fails
+      try { var l = localStorage.getItem('smartHome.lang'); if (l === 'en' || l === 'es') d.lang = l; } catch (e) {}
+    })();
+  </script>
   <script src="./js/i18n.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Saltar al contenido</a>
 
   <!-- ── Navbar ── -->
-  <nav class="navbar navbar-expand-lg navbar-dark" id="siteNav">
+  <nav class="navbar navbar-expand-lg navbar-dark" id="siteNav" aria-label="Principal">
     <div class="container">
       <a class="navbar-brand" href="./index.html">SmartHome</a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir menú" data-i18n-attr="aria-label:nav.toggle">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="navbarNav">
@@ -26,14 +34,17 @@
           <li class="nav-item"><a class="nav-link" href="./theme.html" data-i18n="nav.what">¿Qué es?</a></li>
           <li class="nav-item nav-sub">
             <a class="nav-link active" aria-current="page" href="./services.html" data-i18n="nav.services">Servicios</a>
-            <ul class="nav-sub__menu">
+            <button class="nav-sub__toggle" type="button" aria-expanded="false" aria-controls="navSubMenu" aria-label="Abrir submenú de servicios" data-i18n-attr="aria-label:nav.services.toggle">
+              <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6"/></svg>
+            </button>
+            <ul class="nav-sub__menu" id="navSubMenu">
               <li><a class="nav-sub__link" href="./automatizacion.html" data-i18n="services.01.title">Automatización del Hogar</a></li>
               <li><a class="nav-sub__link" href="./seguridad.html" data-i18n="services.02.title">Seguridad Inteligente</a></li>
               <li><a class="nav-sub__link" href="./energia.html" data-i18n="services.03.title">Ahorro Energético</a></li>
               <li><a class="nav-sub__link" href="./iluminacion.html" data-i18n="services.04.title">Iluminación Inteligente</a></li>
               <li><a class="nav-sub__link" href="./voz.html" data-i18n="services.05.title">Control por Voz</a></li>
               <li><a class="nav-sub__link" href="./clima.html" data-i18n="services.06.title">Climatización Inteligente</a></li>
-              <li class="nav-sub__all"><a class="nav-sub__link is-current" href="./services.html"><span data-i18n="nav.services.all">Ver todos</span> <span class="arrow">→</span></a></li>
+              <li class="nav-sub__all"><a class="nav-sub__link" href="./services.html"><span data-i18n="nav.services.all">Ver todos</span></a></li>
             </ul>
           </li>
           <li class="nav-item"><a class="nav-link" href="./contact.html" data-i18n="nav.contact">Contacto</a></li>
@@ -43,127 +54,119 @@
     </div>
   </nav>
 
-  <!-- ── Page Hero (typographic, no image) ── -->
-  <header class="page-hero">
-    <div class="container">
-      <span class="eyebrow" data-hero style="--i:0; display:inline-block" data-i18n="services.hero.eyebrow">Lo que ofrecemos</span>
-      <h1 class="page-hero__title" data-hero style="--i:1" data-i18n-html="services.hero.title">
-        Nuestros<br><em>Servicios</em>
-      </h1>
-      <p class="page-hero__body" data-hero style="--i:2" data-i18n="services.hero.body">
-        Soluciones integrales de domótica para espacios residenciales. Cada instalación se diseña a medida.
-      </p>
-    </div>
-  </header>
+  <main id="main">
 
   <!-- ── Services Alternating Rows ── -->
-  <section class="services-list">
+  <section class="services-list services-list--top">
     <div class="container">
-      <div class="services-list__header reveal">
-        <span class="eyebrow" style="color: var(--c-text-muted);" data-i18n="services.list.eyebrow">Catálogo completo</span>
-        <h2 class="section-title reveal-mask" data-i18n-html="services.list.title">Cada servicio, <em>a tu medida</em></h2>
-      </div>
+      <header class="services-list__header reveal">
+        <span class="eyebrow" data-i18n="services.hero.eyebrow">Lo que ofrecemos</span>
+        <h1 class="section-title reveal-mask" data-i18n-html="services.list.title">Cada servicio, <em>a tu medida</em></h1>
+        <p class="services-list__lead" data-i18n="services.hero.body">
+          Soluciones integrales de domótica para espacios residenciales. Cada instalación se diseña a medida.
+        </p>
+      </header>
 
       <div class="services-wrapper">
 
       <!-- Row 1 -->
-      <div class="service-row reveal" id="automatizacion">
-        <div class="service-row__visual">
-          <img src="./img/persianas.jpg" alt="Automatización del Hogar" class="service-row__img" data-i18n-attr="alt:services.01.title">
+      <div class="service-row" id="automatizacion">
+        <div class="service-row__visual reveal reveal--fade">
+          <img src="./img/salon-moderno.webp" alt="" class="service-row__img" width="1600" height="2000" loading="lazy" decoding="async">
         </div>
         <div class="service-row__content">
-          <span class="service-row__num">01</span>
-          <h3 class="service-row__title" data-i18n="services.01.title">Automatización del Hogar</h3>
-          <p class="service-row__body" data-i18n="services.01.body">
+          <span class="service-row__num reveal reveal-d1">01</span>
+          <h2 class="service-row__title reveal reveal-d1" data-i18n="services.01.title">Automatización del Hogar</h2>
+          <p class="service-row__body reveal reveal-d2" data-i18n="services.01.body">
             Conecta y controla luces, persianas, puertas de garaje y electrodomésticos desde una única aplicación. Crea rutinas que se activan automáticamente: amanecer, noche, salida de casa.
           </p>
-          <a href="./automatizacion.html" class="service-row__link">
-            <span data-i18n="services.row.more">Ver servicio</span> <span class="arrow">→</span>
+          <a href="./automatizacion.html" class="service-row__link reveal reveal-d3">
+            <span data-i18n="services.row.more">Ver servicio</span>
           </a>
         </div>
       </div>
 
       <!-- Row 2 (reverse) -->
-      <div class="service-row service-row--reverse reveal" id="seguridad">
-        <div class="service-row__visual">
-          <img src="./img/security-cam.jpg" alt="Seguridad Inteligente" class="service-row__img" style="object-position: 30% 55%" data-i18n-attr="alt:services.02.title">
+      <div class="service-row service-row--reverse" id="seguridad">
+        <div class="service-row__visual reveal reveal--fade">
+          <img src="./img/cam2.webp" alt="" class="service-row__img" width="1600" height="899" loading="lazy" decoding="async">
         </div>
         <div class="service-row__content">
-          <span class="service-row__num">02</span>
-          <h3 class="service-row__title" data-i18n="services.02.title">Seguridad Inteligente</h3>
-          <p class="service-row__body" data-i18n="services.02.body">
+          <span class="service-row__num reveal reveal-d1">02</span>
+          <h2 class="service-row__title reveal reveal-d1" data-i18n="services.02.title">Seguridad Inteligente</h2>
+          <p class="service-row__body reveal reveal-d2" data-i18n="services.02.body">
             Cámaras de alta resolución, sensores de movimiento y sistemas de alarma conectados. Recibe alertas instantáneas en tu móvil y accede al vídeo en vivo desde cualquier lugar del mundo.
           </p>
-          <a href="./seguridad.html" class="service-row__link">
-            <span data-i18n="services.row.more">Ver servicio</span> <span class="arrow">→</span>
+          <a href="./seguridad.html" class="service-row__link reveal reveal-d3">
+            <span data-i18n="services.row.more">Ver servicio</span>
           </a>
         </div>
       </div>
 
       <!-- Row 3 -->
-      <div class="service-row reveal" id="energia">
-        <div class="service-row__visual">
-          <img src="./img/energetica.jpg" alt="Ahorro Energético" class="service-row__img" data-i18n-attr="alt:services.03.title">
+      <div class="service-row" id="energia">
+        <div class="service-row__visual reveal reveal--fade">
+          <img src="./img/energetica.webp" alt="" class="service-row__img" width="1080" height="600" loading="lazy" decoding="async">
         </div>
         <div class="service-row__content">
-          <span class="service-row__num">03</span>
-          <h3 class="service-row__title" data-i18n="services.03.title">Ahorro Energético</h3>
-          <p class="service-row__body" data-i18n="services.03.body">
+          <span class="service-row__num reveal reveal-d1">03</span>
+          <h2 class="service-row__title reveal reveal-d1" data-i18n="services.03.title">Ahorro Energético</h2>
+          <p class="service-row__body reveal reveal-d2" data-i18n="services.03.body">
             Monitoriza el consumo en tiempo real y automatiza dispositivos para que solo funcionen cuando se necesitan. Nuestros sistemas reducen el consumo eléctrico hasta un 30% en el primer año.
           </p>
-          <a href="./energia.html" class="service-row__link">
-            <span data-i18n="services.row.more">Ver servicio</span> <span class="arrow">→</span>
+          <a href="./energia.html" class="service-row__link reveal reveal-d3">
+            <span data-i18n="services.row.more">Ver servicio</span>
           </a>
         </div>
       </div>
 
       <!-- Row 4 (reverse) -->
-      <div class="service-row service-row--reverse reveal" id="iluminacion">
-        <div class="service-row__visual">
-          <img src="./img/ilu3.jpg" alt="Iluminación Inteligente" class="service-row__img" data-i18n-attr="alt:services.04.title">
+      <div class="service-row service-row--reverse" id="iluminacion">
+        <div class="service-row__visual reveal reveal--fade">
+          <img src="./img/ilu3.webp" alt="" class="service-row__img" width="1024" height="559" loading="lazy" decoding="async">
         </div>
         <div class="service-row__content">
-          <span class="service-row__num">04</span>
-          <h3 class="service-row__title" data-i18n="services.04.title">Iluminación Inteligente</h3>
-          <p class="service-row__body" data-i18n="services.04.body">
+          <span class="service-row__num reveal reveal-d1">04</span>
+          <h2 class="service-row__title reveal reveal-d1" data-i18n="services.04.title">Iluminación Inteligente</h2>
+          <p class="service-row__body reveal reveal-d2" data-i18n="services.04.body">
             Controla la intensidad y temperatura de color de cada punto de luz desde tu móvil. Crea escenas personalizadas para cada momento: cena, película, trabajo, descanso.
           </p>
-          <a href="./iluminacion.html" class="service-row__link">
-            <span data-i18n="services.row.more">Ver servicio</span> <span class="arrow">→</span>
+          <a href="./iluminacion.html" class="service-row__link reveal reveal-d3">
+            <span data-i18n="services.row.more">Ver servicio</span>
           </a>
         </div>
       </div>
 
       <!-- Row 5 -->
-      <div class="service-row reveal" id="voz">
-        <div class="service-row__visual">
-          <img src="./img/homepod2.jpg" alt="Control por Voz" class="service-row__img" data-i18n-attr="alt:services.05.title">
+      <div class="service-row" id="voz">
+        <div class="service-row__visual reveal reveal--fade">
+          <img src="./img/homepod2.webp" alt="" class="service-row__img" width="1600" height="900" loading="lazy" decoding="async">
         </div>
         <div class="service-row__content">
-          <span class="service-row__num">05</span>
-          <h3 class="service-row__title" data-i18n="services.05.title">Control por Voz</h3>
-          <p class="service-row__body" data-i18n="services.05.body">
+          <span class="service-row__num reveal reveal-d1">05</span>
+          <h2 class="service-row__title reveal reveal-d1" data-i18n="services.05.title">Control por Voz</h2>
+          <p class="service-row__body reveal reveal-d2" data-i18n="services.05.body">
             Integración nativa con Alexa, Google Home y Siri. Controla toda tu instalación con comandos naturales. Sin pantallas, sin fricciones — solo di lo que necesitas.
           </p>
-          <a href="./voz.html" class="service-row__link">
-            <span data-i18n="services.row.more">Ver servicio</span> <span class="arrow">→</span>
+          <a href="./voz.html" class="service-row__link reveal reveal-d3">
+            <span data-i18n="services.row.more">Ver servicio</span>
           </a>
         </div>
       </div>
 
       <!-- Row 6 (reverse) -->
-      <div class="service-row service-row--reverse reveal" id="clima">
-        <div class="service-row__visual">
-          <img src="./img/termo3.jpg" alt="Climatización Inteligente" class="service-row__img" data-i18n-attr="alt:services.06.title">
+      <div class="service-row service-row--reverse" id="clima">
+        <div class="service-row__visual reveal reveal--fade">
+          <img src="./img/termo3.webp" alt="" class="service-row__img" width="643" height="360" loading="lazy" decoding="async">
         </div>
         <div class="service-row__content">
-          <span class="service-row__num">06</span>
-          <h3 class="service-row__title" data-i18n="services.06.title">Climatización Inteligente</h3>
-          <p class="service-row__body" data-i18n="services.06.body">
+          <span class="service-row__num reveal reveal-d1">06</span>
+          <h2 class="service-row__title reveal reveal-d1" data-i18n="services.06.title">Climatización Inteligente</h2>
+          <p class="service-row__body reveal reveal-d2" data-i18n="services.06.body">
             Termostatos inteligentes que aprenden tus hábitos y ajustan la temperatura de forma automática por habitación. El ambiente perfecto siempre que llegues a casa.
           </p>
-          <a href="./clima.html" class="service-row__link">
-            <span data-i18n="services.row.more">Ver servicio</span> <span class="arrow">→</span>
+          <a href="./clima.html" class="service-row__link reveal reveal-d3">
+            <span data-i18n="services.row.more">Ver servicio</span>
           </a>
         </div>
       </div>
@@ -173,8 +176,7 @@
   </section>
 
   <!-- ── CTA Band ── -->
-  <section class="cta-band">
-    <img src="./img/cta-kitchen.jpg" alt="" class="cta-band__bg" aria-hidden="true">
+  <section class="cta-band cta-band--plain">
     <div class="cta-band__content">
       <div class="container">
         <h2 class="cta-band__title reveal-mask" data-i18n-html="cta.services.title">
@@ -184,12 +186,14 @@
           Cuéntanos qué necesitas y te proponemos la instalación perfecta para tu hogar, sin compromiso.
         </p>
         <div class="cta-band__actions reveal reveal-d2">
-          <a href="./contact.html" class="btn-gold" data-i18n="cta.services.primary">Solicitar presupuesto</a>
-          <a href="./theme.html" class="btn-ghost"><span data-i18n="cta.services.secondary">¿Qué es la domótica?</span> <span class="arrow">→</span></a>
+          <a href="./contact.html" class="btn-gold" data-i18n="cta.services.primary">Solicitar visita</a>
+          <a href="./theme.html" class="btn-ghost"><span data-i18n="cta.services.secondary">¿Qué es la domótica?</span></a>
         </div>
       </div>
     </div>
   </section>
+
+  </main>
 
   <!-- ── Footer ── -->
   <footer class="site-footer">
@@ -227,7 +231,7 @@
         </div>
       </div>
       <div class="site-footer__bottom">
-        <span class="footer-legal" data-i18n="footer.legal">&copy; 2024 SmartHome by ERC. Todos los derechos reservados.</span>
+        <span class="footer-legal" data-i18n="footer.legal">&copy; 2026 SmartHome by ERC. Todos los derechos reservados.</span>
         <span class="footer-accent" data-i18n="footer.accent">Vivir bien, es vivir inteligente.</span>
       </div>
     </div>
@@ -245,7 +249,7 @@
       entries.forEach(e => {
         if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
       });
-    }, { threshold: 0.1, rootMargin: '0px 0px -48px 0px' });
+    }, { threshold: 0, rootMargin: '0px 0px -12% 0px' });
     revealEls.forEach(el => io.observe(el));
   </script>
   <script src="./js/motion.js"></script>

@@ -12,6 +12,9 @@
       'nav.services': 'Servicios',
       'nav.services.all': 'Ver todos',
       'nav.contact': 'Contacto',
+      'nav.toggle': 'Abrir menú',
+      'nav.skip': 'Saltar al contenido',
+      'nav.services.toggle': 'Abrir submenú de servicios',
 
       /* Hero (index) */
       'hero.eyebrow': 'Domótica Residencial de Lujo',
@@ -19,7 +22,7 @@
       'hero.headline2': 'Inteligente',
       'hero.body': 'Diseñamos y automatizamos espacios residenciales con tecnología invisible que se adapta a tu vida — no al revés.',
       'hero.cta.primary': 'Ver Servicios',
-      'hero.cta.secondary': 'Hablar con un experto',
+      'hero.cta.secondary': 'Solicitar visita',
       'hero.scroll': 'Descubrir',
       'dimmer.label': 'Intensidad de la luz',
       'dimmer.hint': 'Desliza',
@@ -54,7 +57,7 @@
       /* CTA index */
       'cta.home.title': '¿Quieres transformar<br><em>tu hogar?</em>',
       'cta.home.body': 'Un experto de nuestro equipo visitará tu hogar sin compromiso y te propondrá la solución perfecta.',
-      'cta.home.primary': 'Solicitar consulta gratuita',
+      'cta.home.primary': 'Solicitar visita',
       'cta.home.secondary': 'Conocer más',
 
       /* Footer */
@@ -68,34 +71,25 @@
       'theme.img.alt': 'Interior de hogar inteligente',
       'footer.contact.heading': 'Contacto',
       'footer.contact.visit': 'Solicitar visita',
-      'footer.legal': '© 2024 SmartHome by ERC. Todos los derechos reservados.',
+      'footer.legal': '© 2026 SmartHome by ERC. Todos los derechos reservados.',
       'footer.accent': 'Vivir bien, es vivir inteligente.',
 
       /* Theme page hero */
       'theme.hero.eyebrow': 'Tecnología del hogar',
-      'theme.hero.title': '¿Qué es<br>la <em>Domótica?</em>',
-      'theme.hero.body': 'La inteligencia aplicada al espacio donde más importa: tu hogar.',
+      'theme.hero.title': 'Una casa que se<br><em>adelanta</em> a ti',
+      'theme.hero.body': 'No la controlas. Simplemente responde. Eso es la domótica.',
 
-      /* Theme intro */
-      'theme.intro.eyebrow': 'La idea',
-      'theme.intro.lead': 'Tu hogar responde a ti — no tú a él. Eso es la <em>domótica.</em>',
-      'theme.intro.p1': 'La domótica es la automatización integral del hogar: luces, temperatura, seguridad, persianas y electrodomésticos conectados en un solo ecosistema que puedes controlar desde tu teléfono o con tu voz.',
-      'theme.intro.p2': 'Imagina que tu cafetera enciende cuando te despiertas, que las persianas suben solas con el sol, o que recibes una alerta en tu móvil si se detecta movimiento en casa mientras estás de viaje. Todo eso es posible hoy, y lo hacemos realidad en tu hogar.',
-      'theme.intro.p3': 'No es ciencia ficción: es tecnología discreta, elegante y al servicio de quien vive en el espacio.',
-      'theme.intro.badge.label': 'Sistemas integrados',
+      /* Theme moments */
+      'theme.moment.1.time': '07:00',
+      'theme.moment.1.title': 'La luz entra sola.',
+      'theme.moment.1.text': 'Las persianas suben con el sol y la casa ya está a la temperatura que te gusta. Antes de que abras los ojos.',
+      'theme.moment.2.time': 'Al salir',
+      'theme.moment.2.title': 'Un gesto y todo queda en orden.',
+      'theme.moment.2.text': 'Luces apagadas, puertas cerradas, cámaras atentas. Sin repasar nada, sin volver a comprobar.',
+      'theme.moment.3.time': 'Por la noche',
+      'theme.moment.3.title': 'Una palabra. El salón baja la voz.',
+      'theme.moment.3.text': 'Una escena para cenar, otra para la película. Luz cálida, temperatura justa, todo a su hora.',
 
-      /* Theme benefits */
-      'theme.benefits.eyebrow': 'Por qué importa',
-      'theme.benefits.title': 'Tres razones para <em>automatizar</em>',
-      'theme.benefit.01.title': 'Comodidad sin esfuerzo',
-      'theme.benefit.01.body': 'Controla todos tus dispositivos desde un solo lugar — tu teléfono, tu voz, o de manera completamente automática según tus rutinas diarias. Tu hogar aprende cómo vives.',
-      'theme.benefit.02.title': 'Ahorro de energía',
-      'theme.benefit.02.body': 'Monitoriza el consumo en tiempo real y programa dispositivos para funcionar solo cuando se necesitan. La eficiencia no se nota en el día a día — se nota en la factura.',
-      'theme.benefit.03.title': 'Seguridad real',
-      'theme.benefit.03.body': 'Cámaras conectadas, sensores de movimiento y alarmas inteligentes te avisan al instante. Monitoriza tu hogar estés donde estés, en tiempo real.',
-
-      /* Theme quote */
-      'theme.quote': 'Un hogar inteligente no es un lujo — es la decisión de vivir con <em>más tiempo, más seguridad y más confort.</em>',
 
       /* CTA theme */
       'cta.theme.title': 'Descubre los <em>servicios</em><br>que ofrecemos',
@@ -130,7 +124,7 @@
       /* CTA services */
       'cta.services.title': '¿Te interesa algún<br><em>servicio?</em>',
       'cta.services.body': 'Cuéntanos qué necesitas y te proponemos la instalación perfecta para tu hogar, sin compromiso.',
-      'cta.services.primary': 'Solicitar presupuesto',
+      'cta.services.primary': 'Solicitar visita',
       'cta.services.secondary': '¿Qué es la domótica?',
 
       /* Contact page hero */
@@ -413,6 +407,9 @@
       'nav.services': 'Services',
       'nav.services.all': 'View all',
       'nav.contact': 'Contact',
+      'nav.toggle': 'Toggle navigation',
+      'nav.skip': 'Skip to content',
+      'nav.services.toggle': 'Open services submenu',
 
       /* Hero */
       'hero.eyebrow': 'Luxury Residential Home Automation',
@@ -420,7 +417,7 @@
       'hero.headline2': 'Intelligent',
       'hero.body': 'We design and automate residential spaces with invisible technology that adapts to your life — not the other way around.',
       'hero.cta.primary': 'View Services',
-      'hero.cta.secondary': 'Talk to an expert',
+      'hero.cta.secondary': 'Request a visit',
       'hero.scroll': 'Discover',
       'dimmer.label': 'Light intensity',
       'dimmer.hint': 'Slide',
@@ -455,7 +452,7 @@
       /* CTA index */
       'cta.home.title': 'Ready to transform<br><em>your home?</em>',
       'cta.home.body': 'An expert from our team will visit your home with no obligation and propose the perfect solution.',
-      'cta.home.primary': 'Request free consultation',
+      'cta.home.primary': 'Request a visit',
       'cta.home.secondary': 'Learn more',
 
       /* Footer */
@@ -468,35 +465,26 @@
       'footer.svc.light': 'Lighting',
       'theme.img.alt': 'Smart home interior',
       'footer.contact.heading': 'Contact',
-      'footer.contact.visit': 'Request visit',
-      'footer.legal': '© 2024 SmartHome by ERC. All rights reserved.',
+      'footer.contact.visit': 'Request a visit',
+      'footer.legal': '© 2026 SmartHome by ERC. All rights reserved.',
       'footer.accent': 'To live well is to live intelligently.',
 
       /* Theme hero */
       'theme.hero.eyebrow': 'Home technology',
-      'theme.hero.title': 'What is<br><em>Home Automation?</em>',
-      'theme.hero.body': 'Intelligence applied to the space that matters most: your home.',
+      'theme.hero.title': 'A home that is<br><em>one step</em> ahead',
+      'theme.hero.body': 'You don\'t control it. It simply responds. That is home automation.',
 
-      /* Theme intro */
-      'theme.intro.eyebrow': 'The idea',
-      'theme.intro.lead': 'Your home responds to you — not the other way around. That is <em>home automation.</em>',
-      'theme.intro.p1': 'Home automation is the full integration of your home: lighting, temperature, security, shades and appliances connected in a single ecosystem you can control from your phone or with your voice.',
-      'theme.intro.p2': 'Imagine your coffee maker starting when you wake up, your shades rising with the sun, or getting an alert on your phone if motion is detected at home while you\'re away. All of it is possible today, and we make it real in your home.',
-      'theme.intro.p3': 'It\'s not science fiction: it\'s discreet, elegant technology at the service of the people who live in the space.',
-      'theme.intro.badge.label': 'Integrated systems',
+      /* Theme moments */
+      'theme.moment.1.time': '07:00',
+      'theme.moment.1.title': 'The light comes in on its own.',
+      'theme.moment.1.text': 'The shades rise with the sun and the house is already at the temperature you like. Before you open your eyes.',
+      'theme.moment.2.time': 'Leaving home',
+      'theme.moment.2.title': 'One gesture and everything is in order.',
+      'theme.moment.2.text': 'Lights off, doors locked, cameras watching. Nothing to go back and check.',
+      'theme.moment.3.time': 'At night',
+      'theme.moment.3.title': 'One word. The living room lowers its voice.',
+      'theme.moment.3.text': 'One scene for dinner, another for the movie. Warm light, the right temperature, all on time.',
 
-      /* Theme benefits */
-      'theme.benefits.eyebrow': 'Why it matters',
-      'theme.benefits.title': 'Three reasons to <em>automate</em>',
-      'theme.benefit.01.title': 'Effortless comfort',
-      'theme.benefit.01.body': 'Control every device from a single place — your phone, your voice, or fully automatically based on your daily routines. Your home learns how you live.',
-      'theme.benefit.02.title': 'Energy savings',
-      'theme.benefit.02.body': 'Monitor consumption in real time and schedule devices to run only when needed. Efficiency is invisible day to day — visible on the bill.',
-      'theme.benefit.03.title': 'Real security',
-      'theme.benefit.03.body': 'Connected cameras, motion sensors and smart alarms keep you informed instantly. Monitor your home from wherever you are, in real time.',
-
-      /* Quote */
-      'theme.quote': 'A smart home is not a luxury — it\'s the decision to live with <em>more time, more security and more comfort.</em>',
 
       /* CTA theme */
       'cta.theme.title': 'Discover the <em>services</em><br>we offer',
@@ -531,7 +519,7 @@
       /* CTA services */
       'cta.services.title': 'Interested in a<br><em>service?</em>',
       'cta.services.body': 'Tell us what you need and we\'ll propose the perfect installation for your home, with no obligation.',
-      'cta.services.primary': 'Request a quote',
+      'cta.services.primary': 'Request a visit',
       'cta.services.secondary': 'What is home automation?',
 
       /* Contact hero */

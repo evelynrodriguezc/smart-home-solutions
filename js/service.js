@@ -36,7 +36,7 @@
   const typeOut = (el) => {
     clearInterval(el._t);
     const full = el.dataset.full; let i = 0; el.textContent = '';
-    el._t = setInterval(() => { el.textContent = full.slice(0, ++i); if (i >= full.length) clearInterval(el._t); }, 38);
+    el._t = setInterval(() => { el.textContent = full.slice(0, ++i); if (i >= full.length) clearInterval(el._t); }, 26);
   };
 
   const setActive = (n) => {
@@ -51,7 +51,7 @@
     entries.forEach((e) => { if (e.isIntersecting) setActive(Number(e.target.dataset.layerStep)); });
   }, {
     // on phones the photo is pinned at the top, so read steps lower on screen
-    rootMargin: window.matchMedia('(max-width: 991px)').matches ? '-62% 0px -32% 0px' : '-45% 0px -45% 0px'
+    rootMargin: window.matchMedia('(max-width: 991px)').matches ? '-62% 0px -28% 0px' : '-58% 0px -30% 0px'
   });
   steps.forEach((s) => io.observe(s));
 

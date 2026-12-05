@@ -50,10 +50,12 @@
   flex-direction: column;
   justify-content: center;
   padding: 2rem 0;
-  opacity: 0.28;
+  opacity: 0.45;
   transition: opacity 0.7s ease;
 }
-.layer-step:last-child { min-height: 70vh; }
+.layer-step:last-child { min-height: 62vh; }
+/* room after the last step so its text can rise past the middle before the stage lets go */
+.layers__steps { padding-bottom: 28vh; }
 .layer-step.is-active { opacity: 1; }
 
 .layer-step__num {
@@ -153,7 +155,7 @@ html:not(.motion) .layers__img--glow { display: none; }
   transition: opacity 1.4s var(--ease-io);
 }
 .ilu__art {
-  background: url('../img/ilu-room.jpg') 0 0 / 100% 100% no-repeat;
+  background: url('../img/ilu-room.webp') 0 0 / 100% 100% no-repeat;
   clip-path: polygon(50.5% 35.4%, 56.15% 35%, 56.15% 48.1%, 50.5% 47.4%);
   filter: brightness(1.12);
 }
@@ -171,8 +173,8 @@ html:not(.motion) .layers__img--on { -webkit-mask-image: none; mask-image: none;
 
 .layers__legend {
   position: absolute;
-  left: 1.5rem;
-  bottom: 1.25rem;
+  left: 2.5rem;
+  bottom: 2.25rem;
   z-index: 2;
   display: flex;
   gap: 1.25rem;
@@ -270,6 +272,7 @@ html:not(.motion) .layers__img--on { -webkit-mask-image: none; mask-image: none;
 
 /* ── Responsive ── */
 @media (max-width: 991px) {
+  .layers__steps { padding-bottom: 10vh; }
   .layers__grid { grid-template-columns: 1fr; gap: 0; }
   /* photo pins under the navbar, the steps scroll beneath it */
   .layers__stage {
@@ -382,9 +385,9 @@ html:not(.motion) .layers--shades .layers__frame { --open: 1; }
 .shades__view {
   position: absolute;
   left: 6.4%;
-  top: 17.1%;
+  top: 7.6%;
   width: 42.3%;
-  height: 43.1%;
+  height: 55.6%;
   background:
     linear-gradient(180deg, rgba(255, 252, 245, 0.16) 0%, rgba(255, 252, 245, 0.04) 45%, transparent 100%),
     linear-gradient(118deg, transparent 30%, rgba(255, 255, 255, 0.07) 42%, transparent 56%),
@@ -473,8 +476,8 @@ html:not(.motion) .guard__on { -webkit-mask-image: none; mask-image: none; }
 /* Phone-style notification: interface, not part of the scene */
 .notif {
   position: absolute;
-  top: 1.1rem;
-  right: 1.1rem;
+  top: 2.5rem;
+  right: 2.5rem;
   z-index: 3;
   display: flex;
   align-items: center;
@@ -563,8 +566,8 @@ html:not(.motion) .guard__on { -webkit-mask-image: none; mask-image: none; }
   opacity: 0;
   transform: translateY(-8px);
   transition: opacity 0.6s ease, transform 0.7s var(--ease-out);
-  right: 1.2rem;
-  top: 1.2rem;
+  right: 2.5rem;
+  top: 2.5rem;
   width: min(300px, 62%);
   padding: 1rem 1.1rem 0.9rem;
 }
@@ -608,7 +611,7 @@ html:not(.motion) .guard__on { -webkit-mask-image: none; mask-image: none; }
 
 /* ── Voice: one real photo, the house answers in app-style bubbles ── */
 .voice__room { filter: none; }
-.voice-bubbles { position: absolute; left: 1.2rem; right: 1.2rem; top: 1.2rem; z-index: 3; }
+.voice-bubbles { position: absolute; left: 2.5rem; right: 2.5rem; top: 2.5rem; z-index: 3; }
 .voice-bubble {
   position: absolute;
   left: 0;
@@ -623,7 +626,7 @@ html:not(.motion) .guard__on { -webkit-mask-image: none; mask-image: none; }
   transition: opacity 0.5s ease, transform 0.6s var(--ease-out);
 }
 .voice-bubble strong { display: block; font-size: 0.95rem; font-weight: 500; min-height: 1.2em; }
-.voice-bubble span:not(.voice-bubble__mic) { display: block; margin-top: 3px; font-size: 0.72rem; color: rgba(255, 255, 255, 0.55); opacity: 0; transition: opacity 0.5s ease 1.4s; }
+.voice-bubble span:not(.voice-bubble__mic) { display: block; margin-top: 3px; font-size: 0.72rem; color: rgba(255, 255, 255, 0.55); opacity: 0; transition: opacity 0.5s ease 0.8s; }
 .voice-bubble__mic {
   flex-shrink: 0;
   display: grid;
@@ -645,8 +648,8 @@ html:not(.motion) .guard__on { -webkit-mask-image: none; mask-image: none; }
 /* ── Climate ── */
 .clima__room { filter: none; }
 .clima-card {
-  right: 1.2rem;
-  bottom: 1.2rem;
+  right: 2.5rem;
+  bottom: 2.25rem;
   width: 210px;
   padding: 0.9rem 1rem 1rem;
   text-align: center;

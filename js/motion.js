@@ -16,14 +16,14 @@
 
   /* ── Dimmer: drag (or arrow keys) to set the light level of the hero photo ── */
   const dimmer = document.querySelector('[data-dimmer]');
-  if (dimmer) {
-    const stage = dimmer.closest('.hero__right');
+  if (dimmer && window.matchMedia('(min-width: 992px) and (pointer: fine)').matches) {
+    const stage = dimmer.closest('[data-dim-stage]') || dimmer.closest('.hero__right');
     const track = dimmer.querySelector('.dimmer__rail');
     const label = dimmer.querySelector('[data-dimmer-value]');
     let value = 80;
 
     const render = (v) => {
-      value = Math.max(0, Math.min(100, v));
+      value = Math.max(15, Math.min(100, v)); // never fully dark: the room stays readable
       const lvl = value / 100;
       dimmer.style.setProperty('--level', lvl);
       stage.style.setProperty('--dim', (0.12 + lvl * 1.1).toFixed(3)); // 80% ≈ the photo as shot
@@ -33,6 +33,7 @@
       stage.style.setProperty('--warm', Math.max(0, (lvl - 0.8) * 1.25).toFixed(3));
       label.textContent = `${Math.round(value)}%`;
       track.setAttribute('aria-valuenow', String(Math.round(value)));
+      track.setAttribute('aria-valuetext', `${Math.round(value)}%`);
     };
 
     // Relative drag: grabbing anywhere doesn't jump the level, it nudges it
@@ -63,20 +64,20 @@
       const step = e.shiftKey ? 10 : 5;
       const keys = { ArrowUp: step, ArrowRight: step, ArrowDown: -step, ArrowLeft: -step, PageUp: 20, PageDown: -20 };
       if (e.key in keys) { e.preventDefault(); markUsed(); render(value + keys[e.key]); }
-      else if (e.key === 'Home') { e.preventDefault(); markUsed(); render(0); }
+      else if (e.key === 'Home') { e.preventDefault(); markUsed(); render(15); }
       else if (e.key === 'End') { e.preventDefault(); markUsed(); render(100); }
     });
 
     // Lights-on intro: the dimmer itself rises from dark to 80%
     if (reduce) render(80);
     else {
-      render(4);
+      render(15);
       const rise = () => {
         const t0 = performance.now();
         const step = (now) => {
           if (dimmer.classList.contains('is-used')) return; // user grabbed it mid-intro
           const p = Math.min(1, (now - t0) / 1600);
-          render(4 + 76 * (1 - Math.pow(1 - p, 3)));
+          render(15 + 65 * (1 - Math.pow(1 - p, 3)));
           if (p < 1) requestAnimationFrame(step);
         };
         requestAnimationFrame(step);
@@ -85,6 +86,16 @@
       waitForLoad();
     }
   }
+
+  /* ── Services submenu: click/tap toggle, Escape closes (hover still works on desktop) ── */
+  document.querySelectorAll('.nav-sub').forEach((sub) => {
+    const btn = sub.querySelector('.nav-sub__toggle');
+    if (!btn) return;
+    const set = (open) => { sub.classList.toggle('is-open', open); btn.setAttribute('aria-expanded', String(open)); };
+    btn.addEventListener('click', (e) => { e.preventDefault(); set(!sub.classList.contains('is-open')); });
+    sub.addEventListener('keydown', (e) => { if (e.key === 'Escape') { set(false); btn.focus(); } });
+    document.addEventListener('click', (e) => { if (!sub.contains(e.target)) set(false); });
+  });
 
   /* ── Mask reveals: a fully clipped element has no visible area, so
      IntersectionObserver never fires on it. Watch the parent instead. ── */

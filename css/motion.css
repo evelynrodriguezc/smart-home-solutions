@@ -24,13 +24,15 @@
 .motion.is-loaded .hero__image { transform: scale(1); }
 
 /* ── Dimmer: a hairline rail on the photo; drag anywhere on the photo ── */
-.hero__right[data-dimmable] {
-  cursor: ns-resize;
-  touch-action: pan-x;
-  user-select: none;
-  -webkit-user-select: none;
+@media (min-width: 992px) and (pointer: fine) {
+  [data-dimmable] {
+    cursor: ns-resize;
+    touch-action: pan-x;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  [data-dimmable] img { -webkit-user-drag: none; pointer-events: none; }
 }
-.hero__right[data-dimmable] img { -webkit-user-drag: none; pointer-events: none; }
 /* while dragging, nothing on the page highlights */
 html:has(.dimmer.is-dragging) { user-select: none; -webkit-user-select: none; }
 
@@ -157,46 +159,27 @@ html:has(.dimmer.is-dragging) { user-select: none; -webkit-user-select: none; }
   padding-bottom: 0.14em;
   margin-bottom: -0.14em;
 }
-.motion .hero__headline-serif { margin-bottom: calc(0.35rem - 0.14em); }
 .motion .page-hero__title { margin-bottom: calc(1.25rem - 0.14em); }
+.motion .cta-band__title.reveal-mask { margin-bottom: calc(1.25rem - 0.14em); }
+.motion .moment__title { padding-bottom: 0; margin-bottom: 1.125rem; }
 
 /* ── Images: unveil upward, then settle ── */
-.motion .svc-e__media,
-.motion .service-row__visual {
-  clip-path: inset(100% 0 0 0);
+.motion .svc-e__media {
+  clip-path: inset(100% 0 0 0 round var(--r-lg));
   transition: clip-path 1.3s var(--ease-out);
 }
-.motion .svc-e__media { clip-path: inset(100% 0 0 0 round var(--r-lg)); }
-.motion .svc-e__media .svc-e__img,
-.motion .service-row__visual .service-row__img {
+.motion .svc-e__media .svc-e__img {
   transform: scale(1.25);
   transition: transform 1.6s var(--ease-out), filter 1.2s var(--ease-io);
 }
 .motion .svc-e.visible .svc-e__media { clip-path: inset(0 0 0 0 round var(--r-lg)); }
-.motion .service-row.visible .service-row__visual { clip-path: inset(0 0 0 0); }
-.motion .svc-e.visible .svc-e__media .svc-e__img,
-.motion .service-row.visible .service-row__img { transform: scale(1); }
+.motion .svc-e.visible .svc-e__media .svc-e__img { transform: scale(1); }
 .motion .svc-e.visible:hover .svc-e__media .svc-e__img {
   transform: scale(1.06);
   transition-duration: 0.9s;
 }
 .motion .svc-e.reveal-d1 .svc-e__media { transition-delay: 0.12s; }
 .motion .svc-e.reveal-d2 .svc-e__media { transition-delay: 0.24s; }
-
-/* ── Features strip: a light sweeps across each number ── */
-.motion .features-strip__num {
-  background: linear-gradient(90deg, currentColor 40%, #fff 50%, currentColor 60%) 100% 0 / 300% 100% no-repeat;
-  -webkit-background-clip: text;
-  background-clip: text;
-}
-.motion .features-strip__item.visible .features-strip__num {
-  -webkit-text-fill-color: transparent;
-  animation: numSweep 1.6s var(--ease-io) 0.3s both;
-}
-@keyframes numSweep {
-  from { background-position: 100% 0; }
-  to   { background-position: 0 0; }
-}
 
 /* ── CTA band: slow parallax on the photo ── */
 .motion .cta-band__bg {
@@ -210,9 +193,8 @@ html:has(.dimmer.is-dragging) { user-select: none; -webkit-user-select: none; }
   .motion [data-hero],
   .motion .reveal-mask,
   .motion .svc-e__media,
-  .motion .service-row__visual,
   .motion .svc-e__media .svc-e__img,
-  .motion .service-row__visual .service-row__img {
+  .motion .svc-e__media .svc-e__img {
     transition: none !important;
     clip-path: none !important;
     transform: none !important;
@@ -220,6 +202,4 @@ html:has(.dimmer.is-dragging) { user-select: none; -webkit-user-select: none; }
   }
   .motion .dimmer { transition: none !important; opacity: 1 !important; }
   .motion .cta-band__bg { transform: none !important; }
-  .motion .features-strip__num { animation: none !important; }
-  .motion .features-strip__item.visible .features-strip__num { -webkit-text-fill-color: currentColor; }
 }

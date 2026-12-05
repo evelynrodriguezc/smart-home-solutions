@@ -8,17 +8,25 @@
   <link rel="stylesheet" href="./css/styles.css">
   <link rel="stylesheet" href="./css/motion.css">
   <link rel="stylesheet" href="./css/service.css">
-  <script>document.documentElement.classList.add('motion')</script>
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('motion');
+      setTimeout(function () { d.classList.add('is-loaded'); }, 2500); // intro never stays hidden, even if motion.js fails
+      try { var l = localStorage.getItem('smartHome.lang'); if (l === 'en' || l === 'es') d.lang = l; } catch (e) {}
+    })();
+  </script>
   <script src="./js/i18n.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Saltar al contenido</a>
 
   <!-- ── Navbar ── -->
-  <nav class="navbar navbar-expand-lg navbar-dark" id="siteNav">
+  <nav class="navbar navbar-expand-lg navbar-dark" id="siteNav" aria-label="Principal">
     <div class="container">
       <a class="navbar-brand" href="./index.html">SmartHome</a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir menú" data-i18n-attr="aria-label:nav.toggle">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="navbarNav">
@@ -27,14 +35,17 @@
           <li class="nav-item"><a class="nav-link" href="./theme.html" data-i18n="nav.what">¿Qué es?</a></li>
           <li class="nav-item nav-sub">
             <a class="nav-link active" href="./services.html" data-i18n="nav.services">Servicios</a>
-            <ul class="nav-sub__menu">
+            <button class="nav-sub__toggle" type="button" aria-expanded="false" aria-controls="navSubMenu" aria-label="Abrir submenú de servicios" data-i18n-attr="aria-label:nav.services.toggle">
+              <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6"/></svg>
+            </button>
+            <ul class="nav-sub__menu" id="navSubMenu">
               <li><a class="nav-sub__link" href="./automatizacion.html" data-i18n="services.01.title">Automatización del Hogar</a></li>
               <li><a class="nav-sub__link" href="./seguridad.html" data-i18n="services.02.title">Seguridad Inteligente</a></li>
               <li><a class="nav-sub__link" href="./energia.html" data-i18n="services.03.title">Ahorro Energético</a></li>
               <li><a class="nav-sub__link is-current" href="./iluminacion.html" data-i18n="services.04.title">Iluminación Inteligente</a></li>
               <li><a class="nav-sub__link" href="./voz.html" data-i18n="services.05.title">Control por Voz</a></li>
               <li><a class="nav-sub__link" href="./clima.html" data-i18n="services.06.title">Climatización Inteligente</a></li>
-              <li class="nav-sub__all"><a class="nav-sub__link" href="./services.html"><span data-i18n="nav.services.all">Ver todos</span> <span class="arrow">→</span></a></li>
+              <li class="nav-sub__all"><a class="nav-sub__link" href="./services.html"><span data-i18n="nav.services.all">Ver todos</span></a></li>
             </ul>
           </li>
           <li class="nav-item"><a class="nav-link" href="./contact.html" data-i18n="nav.contact">Contacto</a></li>
@@ -44,10 +55,12 @@
     </div>
   </nav>
 
+  <main id="main">
+
   <!-- ── Page Hero ── -->
   <header class="page-hero page-hero--photo">
-    <img src="./img/ilu-hero.jpg" alt="" class="page-hero__photo" style="object-position: 50% 18%" aria-hidden="true">
-    <img src="./img/ilu-hero-on.jpg" alt="" class="page-hero__photo page-hero__photo--on" style="object-position: 50% 18%" aria-hidden="true">
+    <img src="./img/ilu-hero.webp" alt="" class="page-hero__photo" style="object-position: 50% 18%" aria-hidden="true" width="1600" height="1067" fetchpriority="high">
+    <img src="./img/ilu-hero-on.webp" alt="" class="page-hero__photo page-hero__photo--on" style="object-position: 50% 18%" aria-hidden="true" width="1600" height="1067" fetchpriority="high">
     <div class="container">
       <a href="./services.html" class="svc-back" data-hero style="--i:0"><span class="arrow">←</span> <span data-i18n="svc.back">Todos los servicios</span></a>
       <span class="eyebrow" data-hero style="--i:1; display:block" data-i18n="lighting.hero.eyebrow">Servicio 04 · Iluminación</span>
@@ -90,10 +103,10 @@
       </div>
 
       <div class="layers__stage">
-        <div class="layers__frame" style="--ar: 1800 / 1013">
-          <img src="./img/ilu-room-off.jpg" alt="" class="layers__img layers__img--plain layers__img--off" aria-hidden="true">
-          <img src="./img/ilu-room.jpg" alt="" class="layers__img layers__img--plain layers__img--glow" aria-hidden="true">
-          <img src="./img/ilu-room.jpg" alt="Apartamento de noche con luz bajo los gabinetes, luz de acento y luz en el techo" class="layers__img layers__img--plain layers__img--on" data-i18n-attr="alt:lighting.layers.alt">
+        <div class="layers__frame" style="--ar: 4 / 3">
+          <img src="./img/ilu-room-off.webp" alt="" class="layers__img layers__img--plain layers__img--off" aria-hidden="true" width="1600" height="901" loading="lazy" decoding="async">
+          <img src="./img/ilu-room.webp" alt="" class="layers__img layers__img--plain layers__img--glow" aria-hidden="true" width="1600" height="901" loading="lazy" decoding="async">
+          <img src="./img/ilu-room.webp" alt="Apartamento de noche con luz bajo los gabinetes, luz de acento y luz en el techo" class="layers__img layers__img--plain layers__img--on" data-i18n-attr="alt:lighting.layers.alt" width="1600" height="901" loading="lazy" decoding="async">
           <span class="ilu__art" aria-hidden="true"></span>
           <span class="ilu__art-wash" aria-hidden="true"></span>
           <div class="layers__legend" aria-hidden="true">
@@ -159,8 +172,7 @@
   </section>
 
   <!-- ── CTA Band ── -->
-  <section class="cta-band">
-    <img src="./img/cta-kitchen.jpg" alt="" class="cta-band__bg" aria-hidden="true">
+  <section class="cta-band cta-band--plain">
     <div class="cta-band__content">
       <div class="container">
         <h2 class="cta-band__title reveal-mask" data-i18n-html="cta.services.title">
@@ -170,12 +182,14 @@
           Cuéntanos qué necesitas y te proponemos la instalación perfecta para tu hogar, sin compromiso.
         </p>
         <div class="cta-band__actions reveal reveal-d2">
-          <a href="./contact.html" class="btn-gold" data-i18n="cta.services.primary">Solicitar presupuesto</a>
-          <a href="./theme.html" class="btn-ghost"><span data-i18n="cta.services.secondary">¿Qué es la domótica?</span> <span class="arrow">→</span></a>
+          <a href="./contact.html" class="btn-gold" data-i18n="cta.services.primary">Solicitar visita</a>
+          <a href="./theme.html" class="btn-ghost"><span data-i18n="cta.services.secondary">¿Qué es la domótica?</span></a>
         </div>
       </div>
     </div>
   </section>
+
+  </main>
 
   <!-- ── Footer ── -->
   <footer class="site-footer">
@@ -213,7 +227,7 @@
         </div>
       </div>
       <div class="site-footer__bottom">
-        <span class="footer-legal" data-i18n="footer.legal">&copy; 2024 SmartHome by ERC. Todos los derechos reservados.</span>
+        <span class="footer-legal" data-i18n="footer.legal">&copy; 2026 SmartHome by ERC. Todos los derechos reservados.</span>
         <span class="footer-accent" data-i18n="footer.accent">Vivir bien, es vivir inteligente.</span>
       </div>
     </div>
@@ -231,7 +245,7 @@
       entries.forEach(e => {
         if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
       });
-    }, { threshold: 0.1, rootMargin: '0px 0px -48px 0px' });
+    }, { threshold: 0, rootMargin: '0px 0px -12% 0px' });
     revealEls.forEach(el => io.observe(el));
   </script>
   <script src="./js/motion.js"></script>
