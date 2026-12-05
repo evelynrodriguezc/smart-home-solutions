@@ -1,6 +1,6 @@
 # smart-home-solutions
 
-<img width="727" alt="image" src="https://github.com/user-attachments/assets/45b86b4e-0c61-4942-9b04-849252642c05">
+<img width="727" alt="SmartHome home page: hero with the headline “Come home. The house already knows.”" src="./docs/screenshot.webp">
 
 # Home Automation Website
 
