@@ -87,6 +87,15 @@
     }
   }
 
+  /* ── Mobile menu open: solid navbar (fallback for browsers without :has) ── */
+  const collapse = document.getElementById('navbarNav');
+  const navEl = document.getElementById('siteNav');
+  if (collapse && navEl) {
+    const sync = () => navEl.classList.toggle('menu-open', collapse.classList.contains('show') || collapse.classList.contains('collapsing'));
+    ['show.bs.collapse', 'shown.bs.collapse', 'hide.bs.collapse', 'hidden.bs.collapse'].forEach((ev) => collapse.addEventListener(ev, sync));
+    sync();
+  }
+
   /* ── Services submenu: click/tap toggle, Escape closes (hover still works on desktop) ── */
   document.querySelectorAll('.nav-sub').forEach((sub) => {
     const btn = sub.querySelector('.nav-sub__toggle');

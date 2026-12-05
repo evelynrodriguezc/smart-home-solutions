@@ -189,12 +189,7 @@ ul { list-style: none; padding: 0; margin: 0; }
   color: #fff;
 }
 
-@media (max-width: 991px) {
-  .lang-toggle {
-    margin: 0.75rem 1rem 0;
-    align-self: flex-start;
-  }
-}
+
 
 /* ──────────────────────────────────────────
    BUTTONS
@@ -1662,3 +1657,39 @@ ul { list-style: none; padding: 0; margin: 0; }
   transition: color var(--t-fast), text-decoration-color var(--t-fast);
 }
 .footer-author:hover { color: #fff; text-decoration-color: currentColor; }
+
+/* Language switch: ES / EN with the active one lit */
+.lang-switch { display: flex; align-items: center; margin-left: 1rem; }
+.lang-switch__label { display: none; }
+.lang-toggle { margin-left: 0; min-width: 0; padding: 0.4rem 0.5rem; display: inline-flex; gap: 0.4rem; }
+.lang-toggle__opt { color: rgba(255, 255, 255, 0.38); transition: color var(--t-fast); }
+.lang-toggle__opt.is-on { color: #fff; }
+.lang-toggle__sep { color: rgba(255, 255, 255, 0.2); }
+.lang-toggle:hover .lang-toggle__opt:not(.is-on) { color: rgba(255, 255, 255, 0.7); }
+@media (max-width: 991px) {
+  .lang-switch {
+    justify-content: space-between;
+    margin: 0.75rem 0 0;
+    padding: 0.875rem 1rem 0.25rem;
+    border-top: 1px solid var(--c-border-dark);
+  }
+  .lang-switch__label {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.45);
+  }
+  .lang-toggle { padding: 0.5rem 0; font-size: 0.8rem; }
+}
+
+/* Mobile: solid bar while the menu is open */
+@media (max-width: 991px) {
+  .navbar.menu-open,
+  .navbar:has(.navbar-collapse.show),
+  .navbar:has(.navbar-collapse.collapsing) {
+    background: var(--c-bg-dark);
+    border-bottom-color: var(--c-border-dark);
+  }
+}

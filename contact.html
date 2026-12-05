@@ -50,7 +50,10 @@
           </li>
           <li class="nav-item"><a class="nav-link active" aria-current="page" href="./contact.html" data-i18n="nav.contact">Contacto</a></li>
         </ul>
-        <button type="button" class="lang-toggle" data-lang-toggle aria-label="Switch to English">EN</button>
+        <div class="lang-switch" role="group" aria-label="Idioma" data-i18n-attr="aria-label:nav.lang">
+          <span class="lang-switch__label" data-i18n="nav.lang">Idioma</span>
+          <button type="button" class="lang-toggle" data-lang-toggle aria-label="Switch to English"><span class="lang-toggle__opt is-on">ES</span><span class="lang-toggle__sep" aria-hidden="true">/</span><span class="lang-toggle__opt">EN</span></button>
+        </div>
       </div>
     </div>
   </nav>

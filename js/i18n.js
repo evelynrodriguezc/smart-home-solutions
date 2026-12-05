@@ -13,6 +13,7 @@
       'nav.services.all': 'Ver todos',
       'nav.contact': 'Contacto',
       'nav.toggle': 'Abrir menú',
+      'nav.lang': 'Idioma',
       'nav.skip': 'Saltar al contenido',
       'nav.services.toggle': 'Abrir submenú de servicios',
 
@@ -409,6 +410,7 @@
       'nav.services.all': 'View all',
       'nav.contact': 'Contact',
       'nav.toggle': 'Toggle navigation',
+      'nav.lang': 'Language',
       'nav.skip': 'Skip to content',
       'nav.services.toggle': 'Open services submenu',
 
@@ -845,7 +847,7 @@
 
     // Update toggle button labels
     document.querySelectorAll('[data-lang-toggle]').forEach((btn) => {
-      btn.textContent = lang === 'es' ? 'EN' : 'ES';
+      btn.querySelectorAll('.lang-toggle__opt').forEach((o) => o.classList.toggle('is-on', o.textContent.trim().toLowerCase() === lang));
       btn.setAttribute('aria-label', lang === 'es' ? 'Switch to English' : 'Cambiar a español');
     });
   }
