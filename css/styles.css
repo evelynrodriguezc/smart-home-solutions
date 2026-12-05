@@ -1798,7 +1798,9 @@ a.service-row__visual { display: block; }
 }
 
 /* Contact: form visible at first glance (hero tighter, section starts right under it) */
-.page-hero:has(+ .contact-section) { padding-bottom: 2rem; }
+.page-hero:has(+ .contact-section) { padding: calc(var(--nav-h) + 2rem) 0 1.75rem; }
+.page-hero:has(+ .contact-section) .page-hero__title { font-size: clamp(2rem, 3.4vw, 2.75rem); margin-bottom: 0.875rem; }
+.page-hero:has(+ .contact-section) .page-hero__body { margin-bottom: 0; }
 .contact-section { padding-top: 1.5rem; }
 
 /* Contact: demo notice shown on submit (nothing is sent) */
