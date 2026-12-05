@@ -71,7 +71,8 @@
       'theme.img.alt': 'Interior de hogar inteligente',
       'footer.contact.heading': 'Contacto',
       'footer.contact.visit': 'Solicitar visita',
-      'footer.legal': '© 2026 SmartHome by ERC. Todos los derechos reservados.',
+      'footer.legal': '© 2026 SmartHome.',
+      'footer.by': 'Diseñado por',
       'footer.accent': 'Vivir bien, es vivir inteligente.',
 
       /* Theme page hero */
@@ -466,7 +467,8 @@
       'theme.img.alt': 'Smart home interior',
       'footer.contact.heading': 'Contact',
       'footer.contact.visit': 'Request a visit',
-      'footer.legal': '© 2026 SmartHome by ERC. All rights reserved.',
+      'footer.legal': '© 2026 SmartHome.',
+      'footer.by': 'Designed by',
       'footer.accent': 'To live well is to live intelligently.',
 
       /* Theme hero */
