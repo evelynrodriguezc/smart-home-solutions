@@ -8,7 +8,7 @@
     es: {
       /* Nav */
       'nav.home': 'Inicio',
-      'nav.what': 'Cómo se vive',
+      'nav.what': 'La experiencia',
       'nav.services': 'Servicios',
       'nav.services.all': 'Ver todos',
       'nav.contact': 'Contacto',
@@ -409,7 +409,7 @@
     en: {
       /* Nav */
       'nav.home': 'Home',
-      'nav.what': 'How it feels',
+      'nav.what': 'The experience',
       'nav.services': 'Services',
       'nav.services.all': 'View all',
       'nav.contact': 'Contact',
