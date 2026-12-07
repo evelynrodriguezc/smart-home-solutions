@@ -25,6 +25,7 @@
   --nav-h:    72px;
   --sec-v:    7rem;
   --sec-v-sm: 4rem;
+  --sec-v-band: 5rem; /* CTA and footer bands: one step tighter than sections */
 
   --r-sm: 4px;
   --r-md: 8px;
@@ -812,7 +813,7 @@ ul { list-style: none; padding: 0; margin: 0; }
   position: relative;
   z-index: 2;
   width: 100%;
-  padding: 5rem 0;
+  padding: var(--sec-v-band) 0;
 }
 
 .cta-band__title {
@@ -849,7 +850,7 @@ ul { list-style: none; padding: 0; margin: 0; }
 .site-footer {
   background: var(--c-bg-dark);
   border-top: 1px solid var(--c-border);
-  padding: 5rem 0 0;
+  padding: var(--sec-v-band) 0 0;
 }
 
 .site-footer__top {
@@ -1308,7 +1309,7 @@ ul { list-style: none; padding: 0; margin: 0; }
    RESPONSIVE
 ────────────────────────────────────────── */
 @media (max-width: 1024px) {
-  :root { --sec-v: 5rem; }
+  :root { --sec-v: 5rem; --sec-v-band: 4rem; }
 
   .hero__content { padding: calc(var(--nav-h) + 3rem) 2rem 4rem; max-width: 100%; }
 
@@ -1349,7 +1350,7 @@ ul { list-style: none; padding: 0; margin: 0; }
 }
 
 @media (max-width: 768px) {
-  :root { --sec-v: 4rem; }
+  :root { --sec-v: 4rem; --sec-v-band: 3rem; }
 
   .services-grid { grid-template-columns: 1fr; }
   .svc-card--lg,
@@ -1361,7 +1362,6 @@ ul { list-style: none; padding: 0; margin: 0; }
 
   .svc-editorial { grid-template-columns: 1fr; gap: 2.5rem; }
 
-  .site-footer { padding-top: 3rem; }
   .site-footer__top { grid-template-columns: 1fr 1fr; gap: 1.5rem 1.25rem; padding-bottom: 2rem; }
   .site-footer__top > div:first-child { grid-column: 1 / -1; }
   .site-footer__top > div:last-child { grid-column: 1 / -1; }
@@ -1635,7 +1635,6 @@ ul { list-style: none; padding: 0; margin: 0; }
 
 /* Mobile footer: compact */
 @media (max-width: 768px) {
-  .site-footer { padding-top: 2.5rem; }
   .site-footer__top { grid-template-columns: 1fr 1fr; gap: 1.5rem 1.25rem; padding-bottom: 1.5rem; }
   .site-footer__top > div:first-child,
   .site-footer__top > div:last-child { grid-column: 1 / -1; }
@@ -1735,21 +1734,19 @@ a.service-row__visual { display: block; }
 }
 .moment__link:hover, .moment__link:focus-visible { color: var(--c-accent); text-decoration-color: currentColor; }
 
-/* Service pages: small row of links to the other five services */
+/* Service pages: quiet row of links to the other five services */
 .svc-others {
-  background: var(--c-bg-dark);
   border-top: 1px solid var(--c-border);
-  border-bottom: 1px solid var(--c-border);
-  padding: 2rem 0;
+  padding: 1.25rem 0;
 }
 .svc-others .container {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: 0.75rem 2rem;
+  gap: 0.25rem 1.5rem;
 }
 .svc-others__label {
-  font-size: 0.75rem;
+  font-size: 0.6875rem;
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -1758,7 +1755,7 @@ a.service-row__visual { display: block; }
 .svc-others__list {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.25rem 1.75rem;
+  gap: 0 1.25rem;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -1766,29 +1763,18 @@ a.service-row__visual { display: block; }
 .svc-others__list a {
   display: inline-block;
   padding: 0.5rem 0;
-  font-size: 0.9375rem;
-  color: var(--c-text);
-  text-decoration: underline;
-  text-underline-offset: 0.4em;
-  text-decoration-thickness: 1px;
-  text-decoration-color: rgba(255, 255, 255, 0.22);
-  transition: color var(--t-fast), text-decoration-color var(--t-fast);
+  font-size: 0.8125rem;
+  color: var(--c-text-muted);
+  text-decoration: none;
+  transition: color var(--t-fast);
 }
 .svc-others__list a:hover,
-.svc-others__list a:focus-visible { color: var(--c-accent); text-decoration-color: currentColor; }
+.svc-others__list a:focus-visible { color: var(--c-text); text-decoration: underline; text-underline-offset: 0.4em; text-decoration-thickness: 1px; }
 @media (max-width: 768px) {
-  .svc-others { padding: 1.5rem 0; }
-  .svc-others .container { flex-direction: column; align-items: flex-start; gap: 0.75rem; }
-  .svc-others__list { gap: 0.5rem; }
-  .svc-others__list a {
-    padding: 0.5rem 0.875rem;
-    font-size: 0.875rem;
-    text-decoration: none;
-    border: 1px solid rgba(255, 255, 255, 0.18);
-    border-radius: 999px;
-  }
-  .svc-others__list a:hover,
-  .svc-others__list a:focus-visible { border-color: currentColor; }
+  .svc-others { padding: 1rem 0; }
+  .svc-others .container { gap: 0.25rem 1rem; }
+  .svc-others__label { flex-basis: 100%; }
+  .svc-others__list { gap: 0 1rem; }
 }
 
 /* Mobile menu: the six services are always listed (the collapse scrolls) */

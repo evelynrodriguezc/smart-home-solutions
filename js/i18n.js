@@ -8,7 +8,7 @@
     es: {
       /* Nav */
       'nav.home': 'Inicio',
-      'nav.what': '¿Qué es?',
+      'nav.what': 'Cómo se vive',
       'nav.services': 'Servicios',
       'nav.services.all': 'Ver todos',
       'nav.contact': 'Contacto',
@@ -23,7 +23,7 @@
       'hero.headline2': 'La casa ya lo sabe',
       'hero.body': 'Diseñamos y automatizamos espacios residenciales con tecnología invisible que se adapta a tu vida — no al revés.',
       'hero.cta.primary': 'Ver Servicios',
-      'hero.cta.secondary': 'Solicitar visita',
+      'hero.cta.secondary': 'Solicitar visita gratuita',
       'hero.scroll': 'Descubrir',
       'dimmer.label': 'Intensidad de la luz',
       'dimmer.hint': 'Desliza',
@@ -62,7 +62,7 @@
       /* CTA index */
       'cta.home.title': '¿Quieres transformar<br><em>tu hogar?</em>',
       'cta.home.body': 'Un experto de nuestro equipo visitará tu hogar sin compromiso y te propondrá la solución perfecta.',
-      'cta.home.primary': 'Solicitar visita',
+      'cta.home.primary': 'Solicitar visita gratuita',
       'cta.home.secondary': 'Conocer más',
 
       /* Footer */
@@ -75,7 +75,7 @@
       'footer.svc.light': 'Iluminación',
       'theme.img.alt': 'Interior de hogar inteligente',
       'footer.contact.heading': 'Contacto',
-      'footer.contact.visit': 'Solicitar visita',
+      'footer.contact.visit': 'Solicitar visita gratuita',
       'footer.legal': '© 2026 SmartHome.',
       'footer.by': 'Diseñado por',
       'footer.accent': 'Vivir bien, es vivir inteligente.',
@@ -101,7 +101,7 @@
       'cta.theme.title': 'Descubre los <em>servicios</em><br>que ofrecemos',
       'cta.theme.body': 'Desde la automatización más sencilla hasta instalaciones integrales de alta gama para toda la vivienda.',
       'cta.theme.primary': 'Ver todos los servicios',
-      'cta.theme.secondary': 'Contactar',
+      'cta.theme.secondary': 'Solicitar visita gratuita',
 
       /* Services page hero */
       'services.hero.eyebrow': 'Lo que ofrecemos',
@@ -125,12 +125,11 @@
       'services.05.body': 'Alexa, Google Home o Siri conectados a toda la casa. Le hablas como a una persona y responde con lo que de verdad está pasando.',
       'services.06.title': 'Climatización Inteligente',
       'services.06.body': 'Termostatos que aprenden tus horarios y ajustan cada habitación por separado. Llegas y la casa ya está como te gusta.',
-      'services.row.link': 'Solicitar información',
 
       /* CTA services */
       'cta.services.title': '¿Te interesa algún<br><em>servicio?</em>',
       'cta.services.body': 'Cuéntanos qué necesitas y te proponemos la instalación perfecta para tu hogar, sin compromiso.',
-      'cta.services.primary': 'Solicitar visita',
+      'cta.services.primary': 'Solicitar visita gratuita',
       'cta.services.secondary': '¿Qué es la domótica?',
 
       /* Contact page hero */
@@ -150,7 +149,7 @@
       'contact.form.phone.placeholder': '+1 234 567 890',
       'contact.form.message.label': 'Tu mensaje',
       'contact.form.message.placeholder': 'Cuéntanos qué quieres automatizar, el tamaño de tu hogar, o cualquier detalle que consideres relevante…',
-      'contact.form.submit': 'Enviar mensaje',
+      'contact.form.submit': 'Solicitar visita gratuita',
       'contact.form.demo': 'Sitio de muestra: el mensaje no se envió.',
 
       /* Contact info */
@@ -410,7 +409,7 @@
     en: {
       /* Nav */
       'nav.home': 'Home',
-      'nav.what': 'What is it?',
+      'nav.what': 'How it feels',
       'nav.services': 'Services',
       'nav.services.all': 'View all',
       'nav.contact': 'Contact',
@@ -425,7 +424,7 @@
       'hero.headline2': 'The house already knows',
       'hero.body': 'We design and automate residential spaces with invisible technology that adapts to your life — not the other way around.',
       'hero.cta.primary': 'View Services',
-      'hero.cta.secondary': 'Request a visit',
+      'hero.cta.secondary': 'Book a free visit',
       'hero.scroll': 'Discover',
       'dimmer.label': 'Light intensity',
       'dimmer.hint': 'Slide',
@@ -464,7 +463,7 @@
       /* CTA index */
       'cta.home.title': 'Ready to transform<br><em>your home?</em>',
       'cta.home.body': 'An expert from our team will visit your home with no obligation and propose the perfect solution.',
-      'cta.home.primary': 'Request a visit',
+      'cta.home.primary': 'Book a free visit',
       'cta.home.secondary': 'Learn more',
 
       /* Footer */
@@ -477,7 +476,7 @@
       'footer.svc.light': 'Lighting',
       'theme.img.alt': 'Smart home interior',
       'footer.contact.heading': 'Contact',
-      'footer.contact.visit': 'Request a visit',
+      'footer.contact.visit': 'Book a free visit',
       'footer.legal': '© 2026 SmartHome.',
       'footer.by': 'Designed by',
       'footer.accent': 'To live well is to live intelligently.',
@@ -503,7 +502,7 @@
       'cta.theme.title': 'Discover the <em>services</em><br>we offer',
       'cta.theme.body': 'From the simplest automation to full high-end installations for the entire home.',
       'cta.theme.primary': 'View all services',
-      'cta.theme.secondary': 'Contact us',
+      'cta.theme.secondary': 'Book a free visit',
 
       /* Services hero */
       'services.hero.eyebrow': 'What we offer',
@@ -527,12 +526,11 @@
       'services.05.body': 'Alexa, Google Home or Siri connected to the whole house. You talk to it like a person and it answers with what is really going on.',
       'services.06.title': 'Smart Climate Control',
       'services.06.body': 'Thermostats that learn your schedule and adjust every room separately. You arrive and the house is already just how you like it.',
-      'services.row.link': 'Request info',
 
       /* CTA services */
       'cta.services.title': 'Interested in a<br><em>service?</em>',
       'cta.services.body': 'Tell us what you need and we\'ll propose the perfect installation for your home, with no obligation.',
-      'cta.services.primary': 'Request a visit',
+      'cta.services.primary': 'Book a free visit',
       'cta.services.secondary': 'What is home automation?',
 
       /* Contact hero */
@@ -552,7 +550,7 @@
       'contact.form.phone.placeholder': '+1 234 567 890',
       'contact.form.message.label': 'Your message',
       'contact.form.message.placeholder': 'Tell us what you want to automate, the size of your home, or any detail you consider relevant…',
-      'contact.form.submit': 'Send message',
+      'contact.form.submit': 'Book a free visit',
       'contact.form.demo': 'Demo site: your message was not sent.',
 
       /* Contact info */
